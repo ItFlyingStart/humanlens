@@ -2,11 +2,15 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../application/progress_providers.dart';
+import '../../domain/achievements.dart';
 import '../../domain/journey.dart';
 import '../../domain/progress.dart';
 import '../../domain/scoring.dart';
 import '../../l10n/app_localizations.dart';
+import '../medals/medals.dart';
+import '../theme/app_art.dart';
 import '../theme/app_colors.dart';
+import '../widgets/artwork.dart';
 import '../widgets/content_view.dart';
 import '../widgets/gradient_scaffold.dart';
 import '../widgets/headings.dart';
@@ -27,6 +31,19 @@ class ProgressScreen extends StatelessWidget {
             ScreenHeading(l10n.progressTitle),
             const SizedBox(height: 16),
             _RankCard(journey),
+            const SizedBox(height: 24),
+            SectionHeading(l10n.medalsTitle),
+            const SizedBox(height: 4),
+            const _MedalCount(),
+            const SizedBox(height: 8),
+            const Card(
+              // Lets screen readers read the medals one by one.
+              semanticContainer: false,
+              child: Padding(
+                padding: EdgeInsets.all(8),
+                child: MedalCollection(),
+              ),
+            ),
             const SizedBox(height: 24),
             SectionHeading(l10n.progressSkills),
             const SizedBox(height: 4),
@@ -71,10 +88,38 @@ class _RankCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(_rankName(l10n, journey.rank), style: text.titleLarge),
-            const SizedBox(height: 4),
-            Text(l10n.progressXp(journey.xp), style: text.bodyLarge),
-            const SizedBox(height: 10),
+            // Large text moves the rank below the portrait.
+            Wrap(
+              crossAxisAlignment: WrapCrossAlignment.center,
+              spacing: 16,
+              runSpacing: 8,
+              children: [
+                Container(
+                  width: 76,
+                  height: 76,
+                  padding: const EdgeInsets.all(3),
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: AppColors.accent,
+                  ),
+                  child: const ClipOval(child: Artwork(AppArt.avatar)),
+                ),
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(_rankName(l10n, journey.rank), style: text.titleLarge),
+                    const SizedBox(height: 4),
+                    Text(
+                      l10n.progressXp(journey.xp),
+                      style: text.titleMedium?.copyWith(
+                        color: AppColors.accent,
+                      ),
+                    ),
+                  ],
+                ),
+              ],
+            ),
+            const SizedBox(height: 14),
             _Bar(journey.rankProgress),
             const SizedBox(height: 10),
             Text(
@@ -96,6 +141,20 @@ class _RankCard extends StatelessWidget {
       ),
     );
   }
+}
+
+class _MedalCount extends ConsumerWidget {
+  const _MedalCount();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) => Text(
+    AppLocalizations.of(context).medalsCount(
+      ref.watch(achievementsProvider).length,
+      Achievement.values.length,
+    ),
+    style: Theme.of(context).textTheme.bodyMedium
+        ?.copyWith(color: AppColors.textMuted),
+  );
 }
 
 class _Skills extends ConsumerWidget {
@@ -180,7 +239,7 @@ class _Bar extends StatelessWidget {
       minHeight: 8,
       borderRadius: BorderRadius.circular(4),
       color: AppColors.accent,
-      backgroundColor: AppColors.backgroundBottom,
+      backgroundColor: AppColors.outline.withValues(alpha: 0.35),
     ),
   );
 }

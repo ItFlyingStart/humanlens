@@ -13,9 +13,12 @@ enum CaseLocation { cafe, office, park }
 
 /// One captioned moment of a scene.
 class SceneBeat {
-  const SceneBeat({required this.id, required this.text});
+  const SceneBeat({required this.id, required this.asset, required this.text});
 
   final String id;
+
+  /// The picture of this moment: a key in the asset manifest, not a file path.
+  final String asset;
   final LocalizedText text;
 }
 
@@ -97,7 +100,6 @@ class GameCase {
     required this.version,
     required this.rubricVersion,
     required this.location,
-    required this.asset,
     required this.title,
     required this.briefing,
     required this.beats,
@@ -114,8 +116,6 @@ class GameCase {
   final int rubricVersion;
   final CaseLocation location;
 
-  /// Key in the asset manifest, not a file path.
-  final String asset;
   final LocalizedText title;
   final LocalizedText briefing;
   final List<SceneBeat> beats;
@@ -125,4 +125,7 @@ class GameCase {
   final List<CreditOption> responses;
   final LocalizedText reveal;
   final LocalizedText learningPoint;
+
+  /// Stands for the case in lists: the picture of its first moment.
+  String get coverAsset => beats.first.asset;
 }

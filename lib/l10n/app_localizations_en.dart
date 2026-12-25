@@ -340,4 +340,101 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsFailed => 'The setting could not be saved.';
+
+  @override
+  String get sceneInspect => 'Look closer';
+
+  @override
+  String get inspectHint => 'Pinch or use the buttons to zoom in.';
+
+  @override
+  String get inspectZoomIn => 'Zoom in';
+
+  @override
+  String get inspectZoomOut => 'Zoom out';
+
+  @override
+  String get close => 'Close';
+
+  @override
+  String get medalsTitle => 'Your medals';
+
+  @override
+  String medalsCount(int earned, int total) {
+    return '$earned of $total earned';
+  }
+
+  @override
+  String medalNew(int count, String names) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'New medals: $names',
+      one: 'New medal: $names',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get medalEarned => 'Earned';
+
+  @override
+  String get medalNotEarned => 'Not earned yet';
+
+  @override
+  String get medalFirstCase => 'First case';
+
+  @override
+  String get medalFirstCaseHow => 'Complete your first case.';
+
+  @override
+  String get medalCafe => 'Café regular';
+
+  @override
+  String get medalCafeHow => 'Complete every case in the café.';
+
+  @override
+  String get medalOffice => 'Office insider';
+
+  @override
+  String get medalOfficeHow => 'Complete every case at the office.';
+
+  @override
+  String get medalPark => 'Park stroller';
+
+  @override
+  String get medalParkHow => 'Complete every case in the park.';
+
+  @override
+  String get medalObservation => 'Sharp eye';
+
+  @override
+  String get medalObservationHow =>
+      'Earn all points for observation in a case.';
+
+  @override
+  String get medalUncertainty => 'Open mind';
+
+  @override
+  String get medalUncertaintyHow =>
+      'Earn all points for an open mind in a case.';
+
+  @override
+  String get medalContext => 'Context seeker';
+
+  @override
+  String get medalContextHow => 'Earn all points for context in a case.';
+
+  @override
+  String get medalResponse => 'Kind words';
+
+  @override
+  String get medalResponseHow =>
+      'Earn all points for a respectful response in a case.';
+
+  @override
+  String get medalAllCases => 'City expert';
+
+  @override
+  String get medalAllCasesHow => 'Complete every case in the city.';
 }

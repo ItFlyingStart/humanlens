@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "status": "draft_requires_psychology_and_nl_review",
   "cases": [
     {
@@ -7,7 +7,6 @@
       "version": 2,
       "rubricVersion": 1,
       "location": "cafe",
-      "asset": "placeholder_cafe",
       "title": {
         "en": "The Café Mystery",
         "nl": "Het cafémysterie"
@@ -19,6 +18,7 @@
       "beats": [
         {
           "id": "b1",
+          "asset": "case_001_b1",
           "text": {
             "en": "The guest and their companion are talking.",
             "nl": "De gast en de tafelgenoot zijn in gesprek."
@@ -26,6 +26,7 @@
         },
         {
           "id": "b2",
+          "asset": "case_001_b2",
           "text": {
             "en": "The guest checks their phone and puts it away.",
             "nl": "De gast kijkt op de telefoon en stopt die weg."
@@ -33,6 +34,7 @@
         },
         {
           "id": "b3",
+          "asset": "case_001_b3",
           "text": {
             "en": "The companion asks a question. The guest gives a short answer.",
             "nl": "De tafelgenoot stelt een vraag. De gast geeft een kort antwoord."
@@ -40,6 +42,7 @@
         },
         {
           "id": "b4",
+          "asset": "case_001_b4",
           "text": {
             "en": "The guest looks toward the door.",
             "nl": "De gast kijkt naar de deur."
@@ -47,6 +50,7 @@
         },
         {
           "id": "b5",
+          "asset": "case_001_b5",
           "text": {
             "en": "The guest checks their phone again.",
             "nl": "De gast kijkt opnieuw op de telefoon."
@@ -255,7 +259,6 @@
       "version": 2,
       "rubricVersion": 1,
       "location": "office",
-      "asset": "placeholder_office",
       "title": {
         "en": "The Quiet Meeting",
         "nl": "De stille vergadering"
@@ -267,6 +270,7 @@
       "beats": [
         {
           "id": "b1",
+          "asset": "case_002_b1",
           "text": {
             "en": "The team starts talking about a new plan.",
             "nl": "Het team begint over een nieuw plan."
@@ -274,6 +278,7 @@
         },
         {
           "id": "b2",
+          "asset": "case_002_b2",
           "text": {
             "en": "The colleague in the middle says one sentence.",
             "nl": "De collega in het midden zegt één zin."
@@ -281,6 +286,7 @@
         },
         {
           "id": "b3",
+          "asset": "case_002_b3",
           "text": {
             "en": "The other two discuss the plan. The colleague turns toward whoever is speaking.",
             "nl": "De andere twee bespreken het plan. De collega draait zich steeds naar degene die praat."
@@ -288,6 +294,7 @@
         },
         {
           "id": "b4",
+          "asset": "case_002_b4",
           "text": {
             "en": "The others keep talking. The colleague stays quiet.",
             "nl": "De anderen praten door. De collega blijft stil."
@@ -496,7 +503,6 @@
       "version": 2,
       "rubricVersion": 1,
       "location": "park",
-      "asset": "placeholder_park",
       "title": {
         "en": "A Park Encounter",
         "nl": "Een ontmoeting in het park"
@@ -508,6 +514,7 @@
       "beats": [
         {
           "id": "b1",
+          "asset": "case_003_b1",
           "text": {
             "en": "The two stop on the path and start talking.",
             "nl": "De twee stoppen op het pad en raken in gesprek."
@@ -515,6 +522,7 @@
         },
         {
           "id": "b2",
+          "asset": "case_003_b2",
           "text": {
             "en": "The person on the right moves closer.",
             "nl": "De persoon rechts komt dichterbij."
@@ -522,6 +530,7 @@
         },
         {
           "id": "b3",
+          "asset": "case_003_b3",
           "text": {
             "en": "The person on the left takes a step back.",
             "nl": "De persoon links doet een stap naar achteren."
@@ -529,6 +538,7 @@
         },
         {
           "id": "b4",
+          "asset": "case_003_b4",
           "text": {
             "en": "They keep talking.",
             "nl": "Ze praten verder."
@@ -737,7 +747,6 @@
       "version": 2,
       "rubricVersion": 1,
       "location": "office",
-      "asset": "placeholder_office",
       "title": {
         "en": "The Late Reply",
         "nl": "Het late antwoord"
@@ -749,6 +758,7 @@
       "beats": [
         {
           "id": "b1",
+          "asset": "case_004_b1",
           "text": {
             "en": "A teammate asks the colleague on the right to take on an extra task.",
             "nl": "Een teamgenoot vraagt de collega rechts om een extra taak te doen."
@@ -756,6 +766,7 @@
         },
         {
           "id": "b2",
+          "asset": "case_004_b2",
           "text": {
             "en": "The colleague does not answer right away.",
             "nl": "De collega geeft niet meteen antwoord."
@@ -763,6 +774,7 @@
         },
         {
           "id": "b3",
+          "asset": "case_004_b3",
           "text": {
             "en": "The colleague looks at the laptop.",
             "nl": "De collega kijkt op de laptop."
@@ -770,6 +782,7 @@
         },
         {
           "id": "b4",
+          "asset": "case_004_b4",
           "text": {
             "en": "“Let me think,” says the colleague.",
             "nl": "“Even denken”, zegt de collega."
@@ -978,7 +991,6 @@
       "version": 2,
       "rubricVersion": 1,
       "location": "cafe",
-      "asset": "placeholder_cafe",
       "title": {
         "en": "The Busy Table",
         "nl": "De drukke tafel"
@@ -990,6 +1002,7 @@
       "beats": [
         {
           "id": "b1",
+          "asset": "case_005_b1",
           "text": {
             "en": "The friend on the right starts telling a story.",
             "nl": "De vriend rechts begint een verhaal te vertellen."
@@ -997,6 +1010,7 @@
         },
         {
           "id": "b2",
+          "asset": "case_005_b2",
           "text": {
             "en": "The guest picks up the menu and reads it.",
             "nl": "De gast pakt de menukaart en leest die."
@@ -1004,6 +1018,7 @@
         },
         {
           "id": "b3",
+          "asset": "case_005_b3",
           "text": {
             "en": "The friend keeps talking. The guest turns a page.",
             "nl": "De vriend praat door. De gast slaat een bladzijde om."
@@ -1011,6 +1026,7 @@
         },
         {
           "id": "b4",
+          "asset": "case_005_b4",
           "text": {
             "en": "“Mm-hm,” says the guest, without looking up.",
             "nl": "“Hm-hm”, zegt de gast, zonder op te kijken."
@@ -1219,7 +1235,6 @@
       "version": 2,
       "rubricVersion": 1,
       "location": "park",
-      "asset": "placeholder_park_group",
       "title": {
         "en": "The Group Walk",
         "nl": "De groepswandeling"
@@ -1231,6 +1246,7 @@
       "beats": [
         {
           "id": "b1",
+          "asset": "case_006_b1",
           "text": {
             "en": "Three friends walk ahead, side by side, and chat.",
             "nl": "Drie vrienden lopen voorop, naast elkaar, en kletsen."
@@ -1238,6 +1254,7 @@
         },
         {
           "id": "b2",
+          "asset": "case_006_b2",
           "text": {
             "en": "The fourth walks a few steps behind them.",
             "nl": "De vierde loopt een paar stappen achter hen."
@@ -1245,6 +1262,7 @@
         },
         {
           "id": "b3",
+          "asset": "case_006_b3",
           "text": {
             "en": "The person at the back looks around.",
             "nl": "De persoon achteraan kijkt om zich heen."
@@ -1252,6 +1270,7 @@
         },
         {
           "id": "b4",
+          "asset": "case_006_b4",
           "text": {
             "en": "A friend calls out a question. The person at the back answers with one word.",
             "nl": "Een vriend roept een vraag. De persoon achteraan antwoordt met één woord."

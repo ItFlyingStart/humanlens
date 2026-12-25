@@ -38,7 +38,20 @@ Interface text lives in `lib/l10n/app_en.arb` and `lib/l10n/app_nl.arb`. `flutte
 
 ## Cases
 
-Cases live in `assets/content/cases.json`, in the format described in section 4 of the implementation plan. One completed case in a location opens the next location. Scene images are listed in `assets/manifest.json`. `flutter test` rejects content with missing translations, unknown assets or an incomplete rubric, and says where the problem is.
+Cases live in `assets/content/cases.json`, in the format described in section 4 of the implementation plan. One completed case in a location opens the next location. Every moment of a scene has its own picture, listed in `assets/manifest.json`. `flutter test` rejects content with missing translations, unknown assets or an incomplete rubric, and says where the problem is.
+
+## Art
+
+The pictures are generated on a local computer with Krea 2 Turbo in ComfyUI. `art/prompts.py` describes every picture; moments of one scene share a seed and a setting, so the people stay the same. Expression sheets of the main characters are in `art/characters/`. To change a picture, edit its description, delete its file in `art/masters/` and run:
+
+```
+python art/generate.py
+python art/export.py
+```
+
+The first command needs a running ComfyUI (set `COMFYUI_URL` if it is not on the default port) and `KREA_MODEL` if the model is in a subfolder. The second needs Pillow; it writes the WebP files, the app icon and the asset manifest. The full-size pictures are not in Git, so running it needs all of them.
+
+The Krea 2 Community License allows commercial use up to a yearly revenue limit. Read it before publishing.
 
 ## Saved progress
 

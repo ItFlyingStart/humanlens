@@ -8,6 +8,7 @@ import '../../domain/scoring.dart';
 import '../../l10n/app_localizations.dart';
 import '../theme/app_colors.dart';
 import '../theme/app_theme.dart';
+import 'artwork.dart';
 import 'headings.dart';
 import 'localized.dart';
 
@@ -45,7 +46,7 @@ class CaseCard extends StatelessWidget {
           button: true,
           enabled: isOpen,
           child: Material(
-            color: AppColors.surface,
+            color: AppColors.glass,
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(cornerRadius),
               side: isOpen
@@ -56,9 +57,14 @@ class CaseCard extends StatelessWidget {
             child: InkWell(
               onTap: isOpen ? () => context.push('/case/${gameCase.id}') : null,
               child: Padding(
-                padding: const EdgeInsets.all(16),
+                padding: const EdgeInsets.all(10),
                 child: Row(
                   children: [
+                    _Thumbnail(
+                      path: content.pathOf(gameCase.coverAsset),
+                      isOpen: isOpen,
+                    ),
+                    const SizedBox(width: 14),
                     Expanded(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
@@ -96,6 +102,29 @@ class CaseCard extends StatelessWidget {
       ),
     );
   }
+}
+
+class _Thumbnail extends StatelessWidget {
+  const _Thumbnail({required this.path, required this.isOpen});
+
+  final String path;
+  final bool isOpen;
+
+  @override
+  Widget build(BuildContext context) => ClipRRect(
+    borderRadius: BorderRadius.circular(cornerRadius - 6),
+    child: SizedBox(
+      width: 72,
+      height: 84,
+      child: DecoratedBox(
+        position: DecorationPosition.foreground,
+        decoration: BoxDecoration(
+          color: isOpen ? null : const Color(0xB3070F22),
+        ),
+        child: Artwork(path),
+      ),
+    ),
+  );
 }
 
 /// A location's name, how far the player is, and all its cases.

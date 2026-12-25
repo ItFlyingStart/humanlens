@@ -1,30 +1,26 @@
 import 'dart:ui';
 
-/// Palette from the concept screens, with contrast corrections.
+/// Deep navy, warm gold and translucent panels.
 abstract final class AppColors {
-  static const backgroundTop = Color(0xFF10253C);
-  static const backgroundBottom = Color(0xFF07131F);
-  static const surface = Color(0xFF1D3448);
+  static const backgroundTop = Color(0xFF14294F);
+  static const backgroundBottom = Color(0xFF070F22);
+
+  /// Panels, over a plain background and over artwork. Translucent, but dark
+  /// enough to read text over the brightest picture.
+  static const surface = Color(0xFF172B52);
+  static const glass = Color(0xE00F1D3B);
 
   /// Outlines interactive cards, which barely differ from the background.
-  static const outline = Color(0xFF6F8CA0);
+  static const outline = Color(0xFF8A9CC4);
 
-  static const textPrimary = Color(0xFFF5E9D5);
-  static const textMuted = Color(0xFFB8C6CE);
-  static const accent = Color(0xFF69DFCC);
+  /// Decorative edge of panels that cannot be tapped.
+  static const panelEdge = Color(0x40F6C65B);
 
-  static const buttonStart = Color(0xFF49D5C2);
+  static const textPrimary = Color(0xFFFBF3E4);
+  static const textMuted = Color(0xFFC3CDE0);
+  static const accent = Color(0xFFF6C65B);
 
-  /// Lighter than the mockup's #208D91, which made button text hard to read.
-  static const buttonEnd = Color(0xFF2FA9AB);
-  static const onButton = Color(0xFF09232A);
-
-  static const cityGround = Color(0xFF253F4A);
-  static const cityRoad = Color(0xFF718F87);
-  static const cafe = Color(0xFFC68A59);
-  static const office = Color(0xFF7185A6);
-  static const park = Color(0xFF659B7C);
-
-  /// Darker than the mockup's label colour, which was too faint on [office].
-  static const onLocation = Color(0xFF07131F);
+  static const buttonStart = Color(0xFFFFDD85);
+  static const buttonEnd = Color(0xFFF0A830);
+  static const onButton = Color(0xFF2B1B04);
 }

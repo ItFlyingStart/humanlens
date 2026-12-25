@@ -259,5 +259,58 @@
   "settingsMotion": "Motion",
   "settingsReduceMotion": "Reduce motion",
   "settingsReduceMotionHint": "Scenes wait for you to tap, and screens change without animation.",
-  "settingsFailed": "The setting could not be saved."
+  "settingsFailed": "The setting could not be saved.",
+  "sceneInspect": "Look closer",
+  "inspectHint": "Pinch or use the buttons to zoom in.",
+  "inspectZoomIn": "Zoom in",
+  "inspectZoomOut": "Zoom out",
+  "close": "Close",
+  "medalsTitle": "Your medals",
+  "medalsCount": "{earned} of {total} earned",
+  "medalNew": "{count, plural, =1{New medal: {names}} other{New medals: {names}}}",
+  "medalEarned": "Earned",
+  "medalNotEarned": "Not earned yet",
+  "medalFirstCase": "First case",
+  "medalFirstCaseHow": "Complete your first case.",
+  "medalCafe": "Café regular",
+  "medalCafeHow": "Complete every case in the café.",
+  "medalOffice": "Office insider",
+  "medalOfficeHow": "Complete every case at the office.",
+  "medalPark": "Park stroller",
+  "medalParkHow": "Complete every case in the park.",
+  "medalObservation": "Sharp eye",
+  "medalObservationHow": "Earn all points for observation in a case.",
+  "medalUncertainty": "Open mind",
+  "medalUncertaintyHow": "Earn all points for an open mind in a case.",
+  "medalContext": "Context seeker",
+  "medalContextHow": "Earn all points for context in a case.",
+  "medalResponse": "Kind words",
+  "medalResponseHow": "Earn all points for a respectful response in a case.",
+  "medalAllCases": "City expert",
+  "medalAllCasesHow": "Complete every case in the city.",
+  "@medalsCount": {
+    "placeholders": {
+      "earned": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@medalNew": {
+    "description": "Shown in the debrief when medals were earned.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "names": {
+        "type": "String",
+        "description": "Medal names, separated by commas."
+      }
+    }
+  },
+  "@sceneInspect": {
+    "description": "Opens the picture of the current moment full screen."
+  }
 }

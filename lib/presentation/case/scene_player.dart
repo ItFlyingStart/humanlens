@@ -6,10 +6,11 @@ import '../../domain/game_case.dart';
 import '../../l10n/app_localizations.dart';
 import '../theme/app_colors.dart';
 import '../widgets/localized.dart';
-import '../widgets/scene_image.dart';
 import 'case_step.dart';
+import 'scene_inspector.dart';
 
-/// Shows a scene as captioned moments over a still image.
+/// Shows a scene as captioned moments, each with its own picture. The picture
+/// itself is drawn behind this widget; [onMoment] says which one.
 ///
 /// Moments advance by themselves or by tapping. With reduced motion or a
 /// screen reader they only advance by tapping, so nothing is missed.
@@ -17,13 +18,17 @@ class ScenePlayer extends StatefulWidget {
   const ScenePlayer({
     super.key,
     required this.beats,
-    required this.assetPath,
+    required this.pictures,
+    required this.onMoment,
     required this.isReplay,
     required this.onDone,
   });
 
   final List<SceneBeat> beats;
-  final String assetPath;
+
+  /// The picture of each beat, in the same order.
+  final List<String> pictures;
+  final ValueChanged<int> onMoment;
   final bool isReplay;
   final VoidCallback onDone;
 
@@ -49,6 +54,9 @@ class _ScenePlayerState extends State<ScenePlayer> {
     _tapOnly =
         MediaQuery.disableAnimationsOf(context) ||
         MediaQuery.accessibleNavigationOf(context);
+    for (final picture in widget.pictures) {
+      unawaited(precacheImage(AssetImage(picture), context));
+    }
     _schedule();
   }
 
@@ -82,7 +90,15 @@ class _ScenePlayerState extends State<ScenePlayer> {
 
   void _advance() {
     setState(() => _index++);
+    widget.onMoment(_index);
     _schedule();
+  }
+
+  /// The scene waits while the player looks at the picture.
+  Future<void> _inspect() async {
+    _timer?.cancel();
+    await SceneInspector.open(context, widget.pictures[_index]);
+    if (mounted) _schedule();
   }
 
   void _togglePlaying() {
@@ -95,7 +111,7 @@ class _ScenePlayerState extends State<ScenePlayer> {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
 
-    return CaseStep(
+    return CaseStep.overPicture(
       title: l10n.sceneTitle,
       action: FilledButton(
         onPressed: _onAction,
@@ -108,19 +124,12 @@ class _ScenePlayerState extends State<ScenePlayer> {
         ),
       ),
       children: [
-        const SizedBox(height: 16),
-        SceneImage(widget.assetPath),
-        const SizedBox(height: 12),
-        Card(
-          child: Padding(
-            padding: const EdgeInsets.all(16),
-            child: Semantics(
-              liveRegion: true,
-              child: Text(
-                context.tr(widget.beats[_index].text),
-                style: text.titleMedium,
-              ),
-            ),
+        const SizedBox(height: 8),
+        Semantics(
+          liveRegion: true,
+          child: Text(
+            context.tr(widget.beats[_index].text),
+            style: text.titleMedium,
           ),
         ),
         const SizedBox(height: 4),
@@ -133,6 +142,11 @@ class _ScenePlayerState extends State<ScenePlayer> {
                   l10n.sceneProgress(_index + 1, widget.beats.length),
                   style: text.bodyMedium?.copyWith(color: AppColors.textMuted),
                 ),
+              ),
+              IconButton(
+                onPressed: _inspect,
+                tooltip: l10n.sceneInspect,
+                icon: const Icon(Icons.zoom_in, color: AppColors.accent),
               ),
               if (!_tapOnly && !_isLast)
                 IconButton(

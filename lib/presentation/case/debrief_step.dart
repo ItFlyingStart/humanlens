@@ -6,6 +6,7 @@ import '../../domain/case_session.dart';
 import '../../domain/game_case.dart';
 import '../../domain/scoring.dart';
 import '../../l10n/app_localizations.dart';
+import '../medals/medals.dart';
 import '../theme/app_colors.dart';
 import '../widgets/headings.dart';
 import '../widgets/localized.dart';
@@ -43,6 +44,7 @@ class DebriefStep extends StatelessWidget {
       children: [
         const SizedBox(height: 16),
         const _SaveProblem(),
+        const _NewMedals(),
         _Section(l10n.debriefReveal, [
           Text(context.tr(gameCase.reveal), style: body),
         ]),
@@ -98,6 +100,16 @@ class _SaveProblem extends ConsumerWidget {
         child: Text(l10n.saveRetry),
       ),
     ]);
+  }
+}
+
+class _NewMedals extends ConsumerWidget {
+  const _NewMedals();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final medals = ref.watch(attemptSaverProvider).value ?? const {};
+    return medals.isEmpty ? const SizedBox.shrink() : NewMedals(medals);
   }
 }
 

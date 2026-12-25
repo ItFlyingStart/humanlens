@@ -28,14 +28,39 @@ class ProgressRepository {
   });
 
   /// The highest total for every case that has been completed.
-  Stream<Map<String, int>> watchBestScores() {
+  Stream<Map<String, int>> watchBestScores() =>
+      _bestScores().watch().map(Map.fromEntries);
+
+  Future<Map<String, int>> readBestScores() async =>
+      Map.fromEntries(await _bestScores().get());
+
+  /// Skills that got all their points in at least one attempt.
+  Stream<Set<Skill>> watchPerfectSkills() => _perfectSkills().watchSingle();
+
+  Future<Set<Skill>> readPerfectSkills() => _perfectSkills().getSingle();
+
+  Selectable<MapEntry<String, int>> _bestScores() {
     final best = _db.attempts.total.max();
     final query = _db.selectOnly(_db.attempts)
       ..addColumns([_db.attempts.caseId, best])
       ..groupBy([_db.attempts.caseId]);
-    return query.watch().map(
-      (rows) => {
-        for (final row in rows) row.read(_db.attempts.caseId)!: row.read(best)!,
+    return query.map(
+      (row) => MapEntry(row.read(_db.attempts.caseId)!, row.read(best)!),
+    );
+  }
+
+  Selectable<Set<Skill>> _perfectSkills() {
+    final columns = {
+      Skill.observation: _db.attempts.observation,
+      Skill.uncertainty: _db.attempts.uncertainty,
+      Skill.context: _db.attempts.context,
+      Skill.response: _db.attempts.response,
+    }.map((skill, column) => MapEntry(skill, column.max()));
+    final query = _db.selectOnly(_db.attempts)..addColumns(columns.values);
+    return query.map(
+      (row) => {
+        for (final MapEntry(key: skill, value: best) in columns.entries)
+          if ((row.read(best) ?? 0) >= skill.maximum) skill,
       },
     );
   }

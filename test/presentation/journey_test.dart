@@ -33,6 +33,7 @@ void main() {
       expect(find.text(l10n.homeBestScore(100, 100)), findsNWidgets(6));
       await tapText(tester, l10n.navProgress);
       expect(find.text(l10n.rankMasterObserver), findsOne);
+      expect(find.text(l10n.medalsCount(9, 9)), findsOne);
       expect(find.text(l10n.progressXp(600)), findsOne);
       expect(find.text(l10n.percent(100)), findsNWidgets(4));
     });
@@ -99,5 +100,38 @@ void main() {
     final now = DateTime.now();
     final tomorrow = DateTime(now.year, now.month, now.day + 1);
     expect(find.text(en.reviewOn(tomorrow)), findsOne);
+  });
+
+  testWidgets('new medals are shown once and then collected', (tester) async {
+    final semantics = tester.ensureSemantics();
+    await pumpApp(tester);
+    await tapText(tester, en.homeStartCase);
+    // Not the best response, so that medal stays for later.
+    await playCase(tester, cases.first, en, responseId: 'r2');
+    final first = [
+      en.medalFirstCase,
+      en.medalObservation,
+      en.medalUncertainty,
+      en.medalContext,
+    ].join(', ');
+    expect(find.text(en.medalNew(4, first)), findsOne);
+
+    await tapText(tester, en.playAgain);
+    await playCase(tester, cases.first, en);
+    expect(find.text(en.medalNew(1, en.medalResponse)), findsOne);
+    expect(find.textContaining(en.medalFirstCase), findsNothing);
+
+    await tapText(tester, en.finishButton);
+    await tapText(tester, en.navProgress);
+    expect(find.text(en.medalsCount(5, 9)), findsOne);
+    expect(
+      tester.getSemantics(find.bySemanticsLabel(en.medalPark)),
+      isSemantics(value: en.medalNotEarned, isButton: true, hasTapAction: true),
+    );
+    await tapText(tester, en.medalPark);
+    expect(find.textContaining(en.medalParkHow), findsOne);
+    await tapText(tester, en.close);
+    expect(find.textContaining(en.medalParkHow), findsNothing);
+    semantics.dispose();
   });
 }

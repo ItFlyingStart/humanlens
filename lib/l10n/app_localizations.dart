@@ -694,6 +694,174 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The setting could not be saved.'**
   String get settingsFailed;
+
+  /// Opens the picture of the current moment full screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Look closer'**
+  String get sceneInspect;
+
+  /// No description provided for @inspectHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Pinch or use the buttons to zoom in.'**
+  String get inspectHint;
+
+  /// No description provided for @inspectZoomIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom in'**
+  String get inspectZoomIn;
+
+  /// No description provided for @inspectZoomOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom out'**
+  String get inspectZoomOut;
+
+  /// No description provided for @close.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get close;
+
+  /// No description provided for @medalsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your medals'**
+  String get medalsTitle;
+
+  /// No description provided for @medalsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{earned} of {total} earned'**
+  String medalsCount(int earned, int total);
+
+  /// Shown in the debrief when medals were earned.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{New medal: {names}} other{New medals: {names}}}'**
+  String medalNew(int count, String names);
+
+  /// No description provided for @medalEarned.
+  ///
+  /// In en, this message translates to:
+  /// **'Earned'**
+  String get medalEarned;
+
+  /// No description provided for @medalNotEarned.
+  ///
+  /// In en, this message translates to:
+  /// **'Not earned yet'**
+  String get medalNotEarned;
+
+  /// No description provided for @medalFirstCase.
+  ///
+  /// In en, this message translates to:
+  /// **'First case'**
+  String get medalFirstCase;
+
+  /// No description provided for @medalFirstCaseHow.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete your first case.'**
+  String get medalFirstCaseHow;
+
+  /// No description provided for @medalCafe.
+  ///
+  /// In en, this message translates to:
+  /// **'Café regular'**
+  String get medalCafe;
+
+  /// No description provided for @medalCafeHow.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete every case in the café.'**
+  String get medalCafeHow;
+
+  /// No description provided for @medalOffice.
+  ///
+  /// In en, this message translates to:
+  /// **'Office insider'**
+  String get medalOffice;
+
+  /// No description provided for @medalOfficeHow.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete every case at the office.'**
+  String get medalOfficeHow;
+
+  /// No description provided for @medalPark.
+  ///
+  /// In en, this message translates to:
+  /// **'Park stroller'**
+  String get medalPark;
+
+  /// No description provided for @medalParkHow.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete every case in the park.'**
+  String get medalParkHow;
+
+  /// No description provided for @medalObservation.
+  ///
+  /// In en, this message translates to:
+  /// **'Sharp eye'**
+  String get medalObservation;
+
+  /// No description provided for @medalObservationHow.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn all points for observation in a case.'**
+  String get medalObservationHow;
+
+  /// No description provided for @medalUncertainty.
+  ///
+  /// In en, this message translates to:
+  /// **'Open mind'**
+  String get medalUncertainty;
+
+  /// No description provided for @medalUncertaintyHow.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn all points for an open mind in a case.'**
+  String get medalUncertaintyHow;
+
+  /// No description provided for @medalContext.
+  ///
+  /// In en, this message translates to:
+  /// **'Context seeker'**
+  String get medalContext;
+
+  /// No description provided for @medalContextHow.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn all points for context in a case.'**
+  String get medalContextHow;
+
+  /// No description provided for @medalResponse.
+  ///
+  /// In en, this message translates to:
+  /// **'Kind words'**
+  String get medalResponse;
+
+  /// No description provided for @medalResponseHow.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn all points for a respectful response in a case.'**
+  String get medalResponseHow;
+
+  /// No description provided for @medalAllCases.
+  ///
+  /// In en, this message translates to:
+  /// **'City expert'**
+  String get medalAllCases;
+
+  /// No description provided for @medalAllCasesHow.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete every case in the city.'**
+  String get medalAllCasesHow;
 }
 
 class _AppLocalizationsDelegate

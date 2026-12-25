@@ -7,35 +7,26 @@ import '../theme/app_colors.dart';
 import '../widgets/choice_tile.dart';
 import '../widgets/headings.dart';
 import '../widgets/localized.dart';
-import '../widgets/scene_image.dart';
 import 'case_step.dart';
 
 /// Applies an action to the current session.
 typedef SessionUpdate = void Function(CaseSession Function(CaseSession) action);
 
 class BriefingStep extends StatelessWidget {
-  const BriefingStep({
-    super.key,
-    required this.session,
-    required this.assetPath,
-    required this.update,
-  });
+  const BriefingStep({super.key, required this.session, required this.update});
 
   final CaseSession session;
-  final String assetPath;
   final SessionUpdate update;
 
   @override
-  Widget build(BuildContext context) => CaseStep(
+  Widget build(BuildContext context) => CaseStep.overPicture(
     title: context.tr(session.gameCase.title),
     action: FilledButton(
       onPressed: () => update((s) => s.watchScene()),
       child: Text(AppLocalizations.of(context).briefingWatch),
     ),
     children: [
-      const SizedBox(height: 16),
-      SceneImage(assetPath),
-      const SizedBox(height: 16),
+      const SizedBox(height: 8),
       Text(
         context.tr(session.gameCase.briefing),
         style: Theme.of(context).textTheme.bodyLarge,

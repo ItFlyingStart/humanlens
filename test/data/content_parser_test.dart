@@ -33,8 +33,8 @@ void main() {
 
   final broken = <String, (void Function(Json cafe, Json root), String)>{
     'old schema': (
-      (_, root) => root['schemaVersion'] = 1,
-      'schemaVersion: expected 2, found 1',
+      (_, root) => root['schemaVersion'] = 2,
+      'schemaVersion: expected 3, found 2',
     ),
     'missing case list': ((_, root) => root.remove('cases'), 'cases: must be'),
     'duplicate case': (
@@ -68,8 +68,8 @@ void main() {
       'case_001.reveal: must have en and nl text',
     ),
     'unknown asset': (
-      (cafe, _) => cafe['asset'] = 'nope',
-      'case_001.asset: "nope" is not in the asset manifest',
+      (cafe, _) => item(cafe, 'beats', 1)['asset'] = 'nope',
+      'case_001.beats[1].asset: "nope" is not in the asset manifest',
     ),
     'unknown location': (
       (cafe, _) => cafe['location'] = 'moon',
@@ -116,7 +116,7 @@ void main() {
 
   test('reports every problem at once', () {
     final problems = problemsAfter((cafe, _) {
-      cafe['asset'] = 'nope';
+      item(cafe, 'beats', 0)['asset'] = 'nope';
       cafe['location'] = 'moon';
     });
     expect(problems, hasLength(2));

@@ -2,7 +2,6 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../l10n/app_localizations.dart';
-import 'theme/app_colors.dart';
 
 /// The four main screens with the navigation bar below them.
 class MainShell extends StatelessWidget {
@@ -22,7 +21,6 @@ class MainShell extends StatelessWidget {
       child: Scaffold(
         body: shell,
         bottomNavigationBar: NavigationBar(
-          backgroundColor: AppColors.backgroundBottom,
           selectedIndex: shell.currentIndex,
           onDestinationSelected: shell.goBranch,
           destinations: [

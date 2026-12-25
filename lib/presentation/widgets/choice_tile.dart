@@ -33,7 +33,7 @@ class ChoiceTile extends StatelessWidget {
           checked: selected,
           inMutuallyExclusiveGroup: singleChoice,
           child: Material(
-            color: AppColors.surface,
+            color: selected ? AppColors.surface : AppColors.glass,
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(cornerRadius),
               side: BorderSide(

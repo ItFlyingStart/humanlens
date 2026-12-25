@@ -1,25 +1,210 @@
 {
   "manifestVersion": 1,
   "assets": {
-    "placeholder_cafe": {
-      "path": "assets/scenes/placeholder_cafe.svg",
-      "status": "placeholder",
-      "source": "Scene drawing from plan/HumanLens/art/02-observe.svg"
+    "case_001_b1": {
+      "path": "assets/scenes/case_001_b1.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
     },
-    "placeholder_office": {
-      "path": "assets/scenes/placeholder_office.svg",
-      "status": "placeholder",
-      "source": "Original drawing made for this project"
+    "case_001_b2": {
+      "path": "assets/scenes/case_001_b2.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
     },
-    "placeholder_park": {
-      "path": "assets/scenes/placeholder_park.svg",
-      "status": "placeholder",
-      "source": "Original drawing made for this project"
+    "case_001_b3": {
+      "path": "assets/scenes/case_001_b3.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
     },
-    "placeholder_park_group": {
-      "path": "assets/scenes/placeholder_park_group.svg",
-      "status": "placeholder",
-      "source": "Original drawing made for this project"
+    "case_001_b4": {
+      "path": "assets/scenes/case_001_b4.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_001_b5": {
+      "path": "assets/scenes/case_001_b5.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_002_b1": {
+      "path": "assets/scenes/case_002_b1.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_002_b2": {
+      "path": "assets/scenes/case_002_b2.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_002_b3": {
+      "path": "assets/scenes/case_002_b3.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_002_b4": {
+      "path": "assets/scenes/case_002_b4.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_003_b1": {
+      "path": "assets/scenes/case_003_b1.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_003_b2": {
+      "path": "assets/scenes/case_003_b2.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_003_b3": {
+      "path": "assets/scenes/case_003_b3.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_003_b4": {
+      "path": "assets/scenes/case_003_b4.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_004_b1": {
+      "path": "assets/scenes/case_004_b1.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_004_b2": {
+      "path": "assets/scenes/case_004_b2.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_004_b3": {
+      "path": "assets/scenes/case_004_b3.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_004_b4": {
+      "path": "assets/scenes/case_004_b4.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_005_b1": {
+      "path": "assets/scenes/case_005_b1.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_005_b2": {
+      "path": "assets/scenes/case_005_b2.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_005_b3": {
+      "path": "assets/scenes/case_005_b3.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_005_b4": {
+      "path": "assets/scenes/case_005_b4.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_006_b1": {
+      "path": "assets/scenes/case_006_b1.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_006_b2": {
+      "path": "assets/scenes/case_006_b2.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_006_b3": {
+      "path": "assets/scenes/case_006_b3.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "case_006_b4": {
+      "path": "assets/scenes/case_006_b4.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "hero_home": {
+      "path": "assets/art/hero_home.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "hero_debrief": {
+      "path": "assets/art/hero_debrief.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "hero_avatar": {
+      "path": "assets/art/hero_avatar.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "city_map": {
+      "path": "assets/art/city_map.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "place_cafe": {
+      "path": "assets/art/place_cafe.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "place_office": {
+      "path": "assets/art/place_office.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "place_park": {
+      "path": "assets/art/place_park.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "medal_first_case": {
+      "path": "assets/art/medal_first_case.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "medal_cafe": {
+      "path": "assets/art/medal_cafe.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "medal_office": {
+      "path": "assets/art/medal_office.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "medal_park": {
+      "path": "assets/art/medal_park.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "medal_observation": {
+      "path": "assets/art/medal_observation.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "medal_uncertainty": {
+      "path": "assets/art/medal_uncertainty.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "medal_context": {
+      "path": "assets/art/medal_context.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "medal_response": {
+      "path": "assets/art/medal_response.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
+    },
+    "medal_all_cases": {
+      "path": "assets/art/medal_all_cases.webp",
+      "status": "draft",
+      "source": "Generated with Krea 2 Turbo from art/prompts.py"
     }
   }
 }

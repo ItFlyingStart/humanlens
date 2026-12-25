@@ -2,8 +2,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/database.dart';
 import '../data/progress_repository.dart';
+import '../domain/achievements.dart';
 import '../domain/journey.dart';
 import '../domain/progress.dart';
+import '../domain/scoring.dart';
 import 'content_providers.dart';
 
 final databaseProvider = Provider<AppDatabase>((ref) {
@@ -42,27 +44,58 @@ final journeyProvider = Provider<AsyncValue<Journey>>((ref) {
       );
 });
 
-/// Stores attempts; its state is the outcome of the latest one.
-///
-/// Outlives the case screen, so leaving right after submitting is safe.
-final attemptSaverProvider = NotifierProvider<AttemptSaver, AsyncValue<void>>(
-  AttemptSaver.new,
+final _perfectSkillsProvider = StreamProvider<Set<Skill>>(
+  (ref) => ref.watch(progressRepositoryProvider).watchPerfectSkills(),
 );
 
-class AttemptSaver extends Notifier<AsyncValue<void>> {
+/// Medals earned so far.
+final achievementsProvider = Provider<Set<Achievement>>((ref) {
+  final journey = ref.watch(journeyProvider).value;
+  if (journey == null) return const {};
+  return earnedAchievements(
+    journey: journey,
+    perfectSkills: ref.watch(_perfectSkillsProvider).value ?? const {},
+  );
+});
+
+/// Stores attempts; its state is the outcome of the latest one, with the
+/// medals it earned.
+///
+/// Outlives the case screen, so leaving right after submitting is safe.
+final attemptSaverProvider =
+    NotifierProvider<AttemptSaver, AsyncValue<Set<Achievement>>>(
+      AttemptSaver.new,
+    );
+
+class AttemptSaver extends Notifier<AsyncValue<Set<Achievement>>> {
   CompletedAttempt? _latest;
 
   @override
-  AsyncValue<void> build() => const AsyncData(null);
+  AsyncValue<Set<Achievement>> build() => const AsyncData({});
 
   Future<void> save(CompletedAttempt attempt) async {
     _latest = attempt;
     state = const AsyncLoading();
-    final result = await AsyncValue.guard(
-      () => ref.read(progressRepositoryProvider).record(attempt),
-    );
+    final result = await AsyncValue.guard(() async {
+      final repository = ref.read(progressRepositoryProvider);
+      final content = await ref.read(contentProvider.future);
+      final before = await _earned(repository, content);
+      await repository.record(attempt);
+      return (await _earned(repository, content)).difference(before);
+    });
     if (ref.mounted) state = result;
   }
+
+  Future<Set<Achievement>> _earned(
+    ProgressRepository repository,
+    GameContent content,
+  ) async => earnedAchievements(
+    journey: Journey(
+      cases: content.cases,
+      bestScores: await repository.readBestScores(),
+    ),
+    perfectSkills: await repository.readPerfectSkills(),
+  );
 
   Future<void> retry() async {
     final attempt = _latest;

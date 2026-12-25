@@ -342,4 +342,101 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get settingsFailed => 'De instelling kon niet worden opgeslagen.';
+
+  @override
+  String get sceneInspect => 'Beter kijken';
+
+  @override
+  String get inspectHint => 'Zoom in met twee vingers of met de knoppen.';
+
+  @override
+  String get inspectZoomIn => 'Inzoomen';
+
+  @override
+  String get inspectZoomOut => 'Uitzoomen';
+
+  @override
+  String get close => 'Sluiten';
+
+  @override
+  String get medalsTitle => 'Je medailles';
+
+  @override
+  String medalsCount(int earned, int total) {
+    return '$earned van $total behaald';
+  }
+
+  @override
+  String medalNew(int count, String names) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Nieuwe medailles: $names',
+      one: 'Nieuwe medaille: $names',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get medalEarned => 'Behaald';
+
+  @override
+  String get medalNotEarned => 'Nog niet behaald';
+
+  @override
+  String get medalFirstCase => 'Eerste zaak';
+
+  @override
+  String get medalFirstCaseHow => 'Rond je eerste zaak af.';
+
+  @override
+  String get medalCafe => 'Vaste gast';
+
+  @override
+  String get medalCafeHow => 'Rond alle zaken in het café af.';
+
+  @override
+  String get medalOffice => 'Kantoorkenner';
+
+  @override
+  String get medalOfficeHow => 'Rond alle zaken op kantoor af.';
+
+  @override
+  String get medalPark => 'Parkwandelaar';
+
+  @override
+  String get medalParkHow => 'Rond alle zaken in het park af.';
+
+  @override
+  String get medalObservation => 'Scherpe blik';
+
+  @override
+  String get medalObservationHow =>
+      'Haal in een zaak alle punten voor observeren.';
+
+  @override
+  String get medalUncertainty => 'Open blik';
+
+  @override
+  String get medalUncertaintyHow =>
+      'Haal in een zaak alle punten voor een open blik.';
+
+  @override
+  String get medalContext => 'Contextzoeker';
+
+  @override
+  String get medalContextHow => 'Haal in een zaak alle punten voor context.';
+
+  @override
+  String get medalResponse => 'Vriendelijk woord';
+
+  @override
+  String get medalResponseHow =>
+      'Haal in een zaak alle punten voor respectvol reageren.';
+
+  @override
+  String get medalAllCases => 'Stadskenner';
+
+  @override
+  String get medalAllCasesHow => 'Rond alle zaken in de stad af.';
 }

@@ -188,4 +188,20 @@ void main() {
     expect(await after.select(after.skillProgress).get(), hasLength(4));
     expect(await after.select(after.reviews).get(), hasLength(2));
   });
+
+  test(
+    'a skill counts as perfect once any attempt got all its points',
+    () async {
+      expect(await repository.readPerfectSkills(), isEmpty);
+      await repository.record(_attempt('a'));
+      expect(await repository.readPerfectSkills(), {
+        Skill.uncertainty,
+        Skill.context,
+      });
+      await repository.record(_attempt('b', score: _perfect));
+      // A weaker attempt later takes nothing away.
+      await repository.record(_attempt('c'));
+      expect(await repository.readPerfectSkills(), Skill.values.toSet());
+    },
+  );
 }

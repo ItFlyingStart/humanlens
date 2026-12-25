@@ -17,7 +17,8 @@ class GameContent {
   /// One-based position, shown to the player as the case number.
   int numberOf(GameCase gameCase) => cases.indexOf(gameCase) + 1;
 
-  String assetPathOf(GameCase gameCase) => assetPaths[gameCase.asset]!;
+  /// The file path of an asset key used by a case.
+  String pathOf(String asset) => assetPaths[asset]!;
 }
 
 final contentProvider = FutureProvider<GameContent>(

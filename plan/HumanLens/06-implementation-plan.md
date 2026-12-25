@@ -27,7 +27,7 @@ Checked with a throwaway app on the development machine: code generation, static
 
 - Material widgets come from the separate `material_ui` package in this Flutter version. Import `package:material_ui/material_ui.dart`.
 - `video_player` and `just_audio` resolve and build, but are left out until real media exists. Flame and Rive are not needed.
-- Not yet tested: a physical device, TalkBack itself, and CI on GitHub.
+- Not yet tested: a physical device and TalkBack itself.
 
 ## 3. Gaps found and how to resolve them
 
@@ -53,9 +53,9 @@ Checked with a throwaway app on the development machine: code generation, static
 
 ### Scene beats
 
-Each scene is a still image plus an ordered list of short captioned beats, for example "They check their phone", "They look toward the door", "They check their phone again". Beats advance automatically or by tap, can be replayed, and are read by screen readers. With reduced motion they advance only by tap. Video can later replace the still without changing the case format.
+Each scene is an ordered list of short captioned beats, each with its own picture, for example "They check their phone", "They look toward the door", "They check their phone again". Beats advance automatically or by tap, can be replayed, and are read by screen readers. With reduced motion they advance only by tap.
 
-### Case schema v2
+### Case schema v3
 
 ```json
 {
@@ -63,10 +63,9 @@ Each scene is a still image plus an ordered list of short captioned beats, for e
   "version": 2,
   "rubricVersion": 1,
   "location": "cafe",
-  "asset": "placeholder_cafe",
   "title": { "en": "The Café Mystery", "nl": "..." },
   "briefing": { "en": "...", "nl": "..." },
-  "beats": [{ "id": "b1", "text": { "en": "...", "nl": "..." } }],
+  "beats": [{ "id": "b1", "asset": "case_001_b1", "text": { "en": "...", "nl": "..." } }],
   "observations": [
     { "id": "o1", "kind": "observed", "text": {}, "feedback": {} },
     { "id": "o3", "kind": "inference", "text": {}, "feedback": {} }
@@ -136,7 +135,7 @@ test/  integration_test/  .github/workflows/
 
 ## 6. Build order
 
-Each step ends with formatting, analysis and tests passing. Steps 1 to 7 are built; CI still has to run on GitHub for the first time.
+Each step ends with formatting, analysis and tests passing. Steps 1 to 7 are built, and CI passes on GitHub.
 
 | Step | Build | Done when |
 |---|---|---|
@@ -154,7 +153,7 @@ The home screen's "Daily challenge" tile stays hidden until daily practice exist
 
 ## 7. After the slice
 
-The MVP adds six more cases, daily practice, a review screen, achievements, audio, real scene art and release signing. Set a size budget before producing the 12 video clips, and measure a release build first. Modes other than the core loop, branching conversations and the hotel, conference room and station stay in phase 4.
+The MVP adds six more cases, daily practice, a review screen, audio and release signing. Scene art and nine medals are built. Set a size budget before producing the 12 video clips, and measure a release build first. Modes other than the core loop, branching conversations and the hotel, conference room and station stay in phase 4.
 
 **Needs people, not code:** a psychology educator reviewing all cases, a Dutch speaker reviewing translations, five to ten playtesters, a check on the HumanLens name, and approval of generated art and its licences. Until reviewed, content keeps its draft status.
 

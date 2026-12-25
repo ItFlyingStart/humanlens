@@ -3,7 +3,7 @@ import 'dart:convert';
 import '../domain/game_case.dart';
 import '../domain/scoring.dart';
 
-const supportedSchemaVersion = 2;
+const supportedSchemaVersion = 3;
 
 /// Bundled content is invalid. [problems] lists every problem found, each
 /// starting with where it is, such as `case_001.observations[1].kind`.
@@ -75,10 +75,6 @@ GameCase _parseCase(
   if (rubricVersion > supportedRubricVersion) {
     read.problems.add('$at.rubricVersion: $rubricVersion is not supported');
   }
-  final asset = read.string(json, 'asset', at);
-  if (asset.isNotEmpty && !assetKeys.contains(asset)) {
-    read.problems.add('$at.asset: "$asset" is not in the asset manifest');
-  }
 
   // Beats and options share one ID space per case.
   final ids = <String>{};
@@ -88,6 +84,7 @@ GameCase _parseCase(
     at,
     (item, path) => SceneBeat(
       id: read.id(item, path, ids),
+      asset: read.asset(item, path, assetKeys),
       text: read.text(item, 'text', path),
     ),
   );
@@ -147,7 +144,6 @@ GameCase _parseCase(
     version: read.version(json, 'version', at),
     rubricVersion: rubricVersion,
     location: read.oneOf(json, 'location', at, CaseLocation.values),
-    asset: asset,
     title: read.text(json, 'title', at),
     briefing: read.text(json, 'briefing', at),
     beats: beats,
@@ -193,6 +189,14 @@ class _Reader {
     final value = string(json, 'id', at);
     if (value.isNotEmpty && !seen.add(value)) {
       problems.add('$at.id: "$value" is used more than once');
+    }
+    return value;
+  }
+
+  String asset(Map<String, Object?> json, String at, Set<String> known) {
+    final value = string(json, 'asset', at);
+    if (value.isNotEmpty && !known.contains(value)) {
+      problems.add('$at.asset: "$value" is not in the asset manifest');
     }
     return value;
   }

@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'app_colors.dart';
 
 /// Corner radius of cards, buttons and scene images.
-const double cornerRadius = 14;
+const double cornerRadius = 18;
 
 /// With [reduceMotion], screens replace each other without animation.
 ThemeData buildAppTheme({bool reduceMotion = false}) {
@@ -55,8 +55,13 @@ ThemeData buildAppTheme({bool reduceMotion = false}) {
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(cornerRadius),
                   gradient: const LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
                     colors: [AppColors.buttonStart, AppColors.buttonEnd],
                   ),
+                  boxShadow: const [
+                    BoxShadow(color: Color(0x59F0A830), blurRadius: 14),
+                  ],
                 ),
                 child: child,
               ),
@@ -65,17 +70,29 @@ ThemeData buildAppTheme({bool reduceMotion = false}) {
     outlinedButtonTheme: OutlinedButtonThemeData(
       style: OutlinedButton.styleFrom(
         foregroundColor: AppColors.textPrimary,
+        backgroundColor: AppColors.glass,
         minimumSize: const Size.fromHeight(48),
         padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
         side: const BorderSide(color: AppColors.outline),
         shape: shape,
       ),
     ),
+    navigationBarTheme: NavigationBarThemeData(
+      backgroundColor: AppColors.backgroundBottom,
+      indicatorColor: AppColors.accent,
+      iconTheme: WidgetStateProperty.resolveWith(
+        (states) => IconThemeData(
+          color: states.contains(WidgetState.selected)
+              ? AppColors.onButton
+              : AppColors.textMuted,
+        ),
+      ),
+    ),
     cardTheme: CardThemeData(
-      color: AppColors.surface,
+      color: AppColors.glass,
       elevation: 0,
       margin: EdgeInsets.zero,
-      shape: shape,
+      shape: shape.copyWith(side: const BorderSide(color: AppColors.panelEdge)),
     ),
   );
 }

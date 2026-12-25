@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:humanlens/domain/game_case.dart';
 import 'package:humanlens/l10n/app_localizations.dart';
+import 'package:humanlens/presentation/widgets/artwork.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../fixtures.dart';
@@ -215,6 +216,60 @@ void main() {
     );
     await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
     await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
+    semantics.dispose();
+  });
+
+  testWidgets('each moment shows its own picture', (tester) async {
+    await pumpApp(tester);
+    await tapText(tester, en.homeStartCase);
+    await tapText(tester, en.briefingWatch);
+    for (final beat in cafe.beats) {
+      expect(
+        find.byWidgetPredicate(
+          (widget) =>
+              widget is Artwork && widget.path == bundledAssets()[beat.asset],
+        ),
+        findsOne,
+      );
+      if (beat != cafe.beats.last) await tapText(tester, en.sceneNext);
+    }
+  });
+
+  testWidgets('looking closer pauses the scene and can zoom', (tester) async {
+    final semantics = tester.ensureSemantics();
+    await pumpApp(tester);
+    await tapText(tester, en.homeStartCase);
+    await tapText(tester, en.briefingWatch);
+    await tester.tap(find.byTooltip(en.sceneInspect));
+    await tester.pumpAndSettle();
+    expect(find.text(en.inspectHint), findsOne);
+    await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
+    await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
+
+    final view = tester
+        .widget<InteractiveViewer>(find.byType(InteractiveViewer))
+        .transformationController!;
+    final size = tester.getSize(find.byType(InteractiveViewer));
+    for (var i = 0; i < 6; i++) {
+      await tester.tap(find.byTooltip(en.inspectZoomIn));
+      await tester.pump();
+    }
+    expect(view.value.getMaxScaleOnAxis(), closeTo(4, 0.01));
+    // Zoomed in on the middle.
+    final middle = view.toScene(size.center(Offset.zero));
+    expect((middle - size.center(Offset.zero)).distance, lessThan(1));
+    for (var i = 0; i < 6; i++) {
+      await tester.tap(find.byTooltip(en.inspectZoomOut));
+      await tester.pump();
+    }
+    expect(view.value, Matrix4.identity());
+
+    await tester.pump(const Duration(seconds: 30));
+    await tester.tap(find.byTooltip(en.close));
+    await tester.pumpAndSettle();
+    expect(find.text(cafe.beats.first.text.en), findsOne);
+    await tester.pump(const Duration(seconds: 6));
+    expect(find.text(cafe.beats[1].text.en), findsOne);
     semantics.dispose();
   });
 }
