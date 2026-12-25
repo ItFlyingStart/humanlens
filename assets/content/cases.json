@@ -1,0 +1,1459 @@
+{
+  "schemaVersion": 2,
+  "status": "draft_requires_psychology_and_nl_review",
+  "cases": [
+    {
+      "id": "case_001",
+      "version": 2,
+      "rubricVersion": 1,
+      "location": "cafe",
+      "asset": "placeholder_cafe",
+      "title": {
+        "en": "The Café Mystery",
+        "nl": "Het cafémysterie"
+      },
+      "briefing": {
+        "en": "Two people share a table in a café. Watch the guest on the left. Notice what they do before you decide what it means.",
+        "nl": "Twee mensen delen een tafel in een café. Kijk naar de gast links. Let op wat die persoon doet, voordat je bepaalt wat het betekent."
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "text": {
+            "en": "The guest and their companion are talking.",
+            "nl": "De gast en de tafelgenoot zijn in gesprek."
+          }
+        },
+        {
+          "id": "b2",
+          "text": {
+            "en": "The guest checks their phone and puts it away.",
+            "nl": "De gast kijkt op de telefoon en stopt die weg."
+          }
+        },
+        {
+          "id": "b3",
+          "text": {
+            "en": "The companion asks a question. The guest gives a short answer.",
+            "nl": "De tafelgenoot stelt een vraag. De gast geeft een kort antwoord."
+          }
+        },
+        {
+          "id": "b4",
+          "text": {
+            "en": "The guest looks toward the door.",
+            "nl": "De gast kijkt naar de deur."
+          }
+        },
+        {
+          "id": "b5",
+          "text": {
+            "en": "The guest checks their phone again.",
+            "nl": "De gast kijkt opnieuw op de telefoon."
+          }
+        }
+      ],
+      "observations": [
+        {
+          "id": "o1",
+          "kind": "observed",
+          "text": {
+            "en": "Checks their phone twice",
+            "nl": "Kijkt twee keer op de telefoon"
+          },
+          "feedback": {
+            "en": "You could see this happen, once early on and once at the end.",
+            "nl": "Dit kon je zien gebeuren: één keer in het begin en één keer aan het eind."
+          }
+        },
+        {
+          "id": "o2",
+          "kind": "inference",
+          "text": {
+            "en": "Is bored with the conversation",
+            "nl": "Vindt het gesprek saai"
+          },
+          "feedback": {
+            "en": "This is a conclusion about how they feel. The scene only shows what they do.",
+            "nl": "Dit is een conclusie over wat iemand voelt. De scène laat alleen zien wat iemand doet."
+          }
+        },
+        {
+          "id": "o3",
+          "kind": "observed",
+          "text": {
+            "en": "Looks toward the door",
+            "nl": "Kijkt naar de deur"
+          },
+          "feedback": {
+            "en": "You could see this happen. On its own, it does not tell you why.",
+            "nl": "Dit kon je zien gebeuren. Het zegt op zichzelf niet waarom."
+          }
+        },
+        {
+          "id": "o4",
+          "kind": "notShown",
+          "text": {
+            "en": "Gets up from the table",
+            "nl": "Staat op van tafel"
+          },
+          "feedback": {
+            "en": "This did not happen in the scene. A replay can help you check what you remember.",
+            "nl": "Dit gebeurde niet in de scène. Opnieuw kijken helpt om je herinnering te controleren."
+          }
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "i1",
+          "kind": "plausible",
+          "text": {
+            "en": "They may be waiting for someone",
+            "nl": "Misschien wacht de gast op iemand"
+          },
+          "feedback": {
+            "en": "This fits both the phone and the glance at the door.",
+            "nl": "Dit past bij de telefoon en bij de blik naar de deur."
+          }
+        },
+        {
+          "id": "i2",
+          "kind": "overclaim",
+          "text": {
+            "en": "They clearly dislike their companion",
+            "nl": "De gast mag de tafelgenoot duidelijk niet"
+          },
+          "feedback": {
+            "en": "Nothing in the scene shows this. A short answer or a glance away can have many causes.",
+            "nl": "Niets in de scène laat dit zien. Een kort antwoord of een blik opzij kan veel oorzaken hebben."
+          }
+        },
+        {
+          "id": "i3",
+          "kind": "plausible",
+          "text": {
+            "en": "They may be expecting a message",
+            "nl": "Misschien verwacht de gast een bericht"
+          },
+          "feedback": {
+            "en": "This could explain checking the phone twice.",
+            "nl": "Dit kan verklaren waarom de gast twee keer op de telefoon kijkt."
+          }
+        },
+        {
+          "id": "i4",
+          "kind": "plausible",
+          "text": {
+            "en": "They may feel rushed",
+            "nl": "Misschien heeft de gast haast"
+          },
+          "feedback": {
+            "en": "This is possible too. They could be keeping an eye on the time.",
+            "nl": "Ook dit is mogelijk. Misschien houdt de gast de tijd in de gaten."
+          }
+        },
+        {
+          "id": "i5",
+          "kind": "notEnoughInfo",
+          "text": {
+            "en": "There is not enough information to be sure",
+            "nl": "Er is te weinig informatie om het zeker te weten"
+          },
+          "feedback": {
+            "en": "Leaving the question open is a good habit when several explanations fit.",
+            "nl": "De vraag openlaten is een goede gewoonte als meerdere verklaringen passen."
+          }
+        }
+      ],
+      "contextQuestions": [
+        {
+          "id": "q1",
+          "credit": 0.5,
+          "text": {
+            "en": "Watching a little longer",
+            "nl": "Nog wat langer kijken"
+          },
+          "feedback": {
+            "en": "You may notice more, but you would still be guessing at the reason.",
+            "nl": "Je merkt misschien meer op, maar naar de reden blijf je raden."
+          }
+        },
+        {
+          "id": "q2",
+          "credit": 1,
+          "text": {
+            "en": "Asking whether they are expecting someone",
+            "nl": "Vragen of de gast iemand verwacht"
+          },
+          "feedback": {
+            "en": "A simple, open question lets them explain it in their own words.",
+            "nl": "Met een eenvoudige, open vraag kan de gast het zelf uitleggen."
+          }
+        },
+        {
+          "id": "q3",
+          "credit": 0,
+          "text": {
+            "en": "Studying their face for the real reason",
+            "nl": "De echte reden van het gezicht proberen af te lezen"
+          },
+          "feedback": {
+            "en": "A facial expression does not reveal a reason. The person can tell you more.",
+            "nl": "Een gezichtsuitdrukking verraadt geen reden. De persoon zelf kan je meer vertellen."
+          }
+        }
+      ],
+      "responses": [
+        {
+          "id": "r1",
+          "credit": 0,
+          "text": {
+            "en": "“Am I boring you?”",
+            "nl": "“Verveel ik je?”"
+          },
+          "feedback": {
+            "en": "This assumes a reason and may put them on the defensive.",
+            "nl": "Zo vul je zelf een reden in, en dat kan de ander in de verdediging brengen."
+          }
+        },
+        {
+          "id": "r2",
+          "credit": 0.5,
+          "text": {
+            "en": "Carry on talking and say nothing about it",
+            "nl": "Doorpraten en er niets over zeggen"
+          },
+          "feedback": {
+            "en": "This gives them space, but you miss a chance to check in.",
+            "nl": "Dit geeft ruimte, maar je mist een kans om te vragen hoe het gaat."
+          }
+        },
+        {
+          "id": "r3",
+          "credit": 1,
+          "text": {
+            "en": "“Is everything okay, or are you waiting for someone?”",
+            "nl": "“Gaat alles goed, of wacht je op iemand?”"
+          },
+          "feedback": {
+            "en": "This is kind and open, and leaves them free to share as much as they like.",
+            "nl": "Dit is vriendelijk en open, en laat de ander vrij om te delen wat die wil."
+          }
+        }
+      ],
+      "reveal": {
+        "en": "The guest was waiting for a friend who was running late. Before you knew that, the other explanations were possible too.",
+        "nl": "De gast wachtte op een vriend die te laat was. Voordat je dat wist, waren de andere verklaringen ook mogelijk."
+      },
+      "learningPoint": {
+        "en": "A glance at a phone does not prove boredom or dishonesty. When you are unsure, ask for context.",
+        "nl": "Een blik op een telefoon bewijst geen verveling of oneerlijkheid. Twijfel je? Vraag dan naar de context."
+      }
+    },
+    {
+      "id": "case_002",
+      "version": 2,
+      "rubricVersion": 1,
+      "location": "office",
+      "asset": "placeholder_office",
+      "title": {
+        "en": "The Quiet Meeting",
+        "nl": "De stille vergadering"
+      },
+      "briefing": {
+        "en": "A small team is meeting at the office. Watch the colleague in the middle.",
+        "nl": "Een klein team vergadert op kantoor. Kijk naar de collega in het midden."
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "text": {
+            "en": "The team starts talking about a new plan.",
+            "nl": "Het team begint over een nieuw plan."
+          }
+        },
+        {
+          "id": "b2",
+          "text": {
+            "en": "The colleague in the middle says one sentence.",
+            "nl": "De collega in het midden zegt één zin."
+          }
+        },
+        {
+          "id": "b3",
+          "text": {
+            "en": "The other two discuss the plan. The colleague turns toward whoever is speaking.",
+            "nl": "De andere twee bespreken het plan. De collega draait zich steeds naar degene die praat."
+          }
+        },
+        {
+          "id": "b4",
+          "text": {
+            "en": "The others keep talking. The colleague stays quiet.",
+            "nl": "De anderen praten door. De collega blijft stil."
+          }
+        }
+      ],
+      "observations": [
+        {
+          "id": "o1",
+          "kind": "inference",
+          "text": {
+            "en": "Does not care about the plan",
+            "nl": "Geeft niets om het plan"
+          },
+          "feedback": {
+            "en": "This is a conclusion about what they think. The scene only shows that they say little.",
+            "nl": "Dit is een conclusie over wat iemand denkt. De scène laat alleen zien dat de collega weinig zegt."
+          }
+        },
+        {
+          "id": "o2",
+          "kind": "observed",
+          "text": {
+            "en": "Speaks only briefly",
+            "nl": "Praat maar kort"
+          },
+          "feedback": {
+            "en": "You could see this happen.",
+            "nl": "Dit kon je zien gebeuren."
+          }
+        },
+        {
+          "id": "o3",
+          "kind": "notShown",
+          "text": {
+            "en": "Interrupts someone",
+            "nl": "Onderbreekt iemand"
+          },
+          "feedback": {
+            "en": "This did not happen in the scene. A replay can help you check what you remember.",
+            "nl": "Dit gebeurde niet in de scène. Opnieuw kijken helpt om je herinnering te controleren."
+          }
+        },
+        {
+          "id": "o4",
+          "kind": "observed",
+          "text": {
+            "en": "Turns toward whoever is speaking",
+            "nl": "Draait zich naar degene die praat"
+          },
+          "feedback": {
+            "en": "You could see this happen. It is easy to miss when you focus on the silence.",
+            "nl": "Dit kon je zien gebeuren. Je mist het makkelijk als je vooral op de stilte let."
+          }
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "i1",
+          "kind": "plausible",
+          "text": {
+            "en": "They may be thinking it over",
+            "nl": "Misschien denkt de collega erover na"
+          },
+          "feedback": {
+            "en": "This fits the short remark and the attention to the others.",
+            "nl": "Dit past bij de korte opmerking en de aandacht voor de anderen."
+          }
+        },
+        {
+          "id": "i2",
+          "kind": "plausible",
+          "text": {
+            "en": "They may prefer to listen first",
+            "nl": "Misschien luistert de collega liever eerst"
+          },
+          "feedback": {
+            "en": "Many people form their opinion by listening.",
+            "nl": "Veel mensen vormen hun mening door te luisteren."
+          }
+        },
+        {
+          "id": "i3",
+          "kind": "notEnoughInfo",
+          "text": {
+            "en": "There is not enough information to be sure",
+            "nl": "Er is te weinig informatie om het zeker te weten"
+          },
+          "feedback": {
+            "en": "Leaving the question open is a good habit when several explanations fit.",
+            "nl": "De vraag openlaten is een goede gewoonte als meerdere verklaringen passen."
+          }
+        },
+        {
+          "id": "i4",
+          "kind": "overclaim",
+          "text": {
+            "en": "They clearly disagree with the plan",
+            "nl": "De collega is het duidelijk oneens met het plan"
+          },
+          "feedback": {
+            "en": "Silence does not show disagreement. It does not show agreement either.",
+            "nl": "Stilte laat niet zien dat iemand het oneens is. Ook niet dat iemand het eens is."
+          }
+        },
+        {
+          "id": "i5",
+          "kind": "plausible",
+          "text": {
+            "en": "They may be unsure about the topic",
+            "nl": "Misschien is de collega onzeker over het onderwerp"
+          },
+          "feedback": {
+            "en": "This is possible too, but nothing in the scene confirms it.",
+            "nl": "Ook dit is mogelijk, maar niets in de scène bevestigt het."
+          }
+        }
+      ],
+      "contextQuestions": [
+        {
+          "id": "q1",
+          "credit": 1,
+          "text": {
+            "en": "Inviting them to share a thought, if they want to",
+            "nl": "De collega uitnodigen om iets te delen, als die dat wil"
+          },
+          "feedback": {
+            "en": "An invitation gives room and still leaves the choice to them.",
+            "nl": "Een uitnodiging geeft ruimte en laat de keuze bij de ander."
+          }
+        },
+        {
+          "id": "q2",
+          "credit": 0,
+          "text": {
+            "en": "Taking their silence as a yes",
+            "nl": "De stilte opvatten als een ja"
+          },
+          "feedback": {
+            "en": "This fills in the answer for them. You would not learn what they think.",
+            "nl": "Zo vul je het antwoord voor de ander in. Je leert niet wat die denkt."
+          }
+        },
+        {
+          "id": "q3",
+          "credit": 0.5,
+          "text": {
+            "en": "Waiting to see whether they speak later",
+            "nl": "Afwachten of de collega later iets zegt"
+          },
+          "feedback": {
+            "en": "This gives time, but the moment may pass without you finding out.",
+            "nl": "Dit geeft tijd, maar het moment kan voorbijgaan zonder dat je het weet."
+          }
+        }
+      ],
+      "responses": [
+        {
+          "id": "r1",
+          "credit": 0.5,
+          "text": {
+            "en": "Say nothing now and ask after the meeting",
+            "nl": "Nu niets zeggen en het na de vergadering vragen"
+          },
+          "feedback": {
+            "en": "This is considerate, but their idea may come too late for this discussion.",
+            "nl": "Dit is attent, maar een idee komt dan misschien te laat voor dit gesprek."
+          }
+        },
+        {
+          "id": "r2",
+          "credit": 1,
+          "text": {
+            "en": "“Would you like to add anything?”",
+            "nl": "“Wil je nog iets toevoegen?”"
+          },
+          "feedback": {
+            "en": "This is open and easy to decline, so there is little pressure.",
+            "nl": "Dit is open en makkelijk af te slaan, dus er is weinig druk."
+          }
+        },
+        {
+          "id": "r3",
+          "credit": 0,
+          "text": {
+            "en": "“Why aren’t you saying anything?”",
+            "nl": "“Waarom zeg je niets?”"
+          },
+          "feedback": {
+            "en": "This can sound like criticism and puts them on the spot.",
+            "nl": "Dit kan klinken als kritiek en zet iemand voor het blok."
+          }
+        }
+      ],
+      "reveal": {
+        "en": "The colleague was working through a complicated question about the plan. Before you knew that, the other explanations were possible too.",
+        "nl": "De collega dacht na over een lastige vraag over het plan. Voordat je dat wist, waren de andere verklaringen ook mogelijk."
+      },
+      "learningPoint": {
+        "en": "Silence can mean many things. An open invitation gives someone room to speak without pressure.",
+        "nl": "Stilte kan veel betekenen. Een open uitnodiging geeft iemand ruimte om te praten, zonder druk."
+      }
+    },
+    {
+      "id": "case_003",
+      "version": 2,
+      "rubricVersion": 1,
+      "location": "park",
+      "asset": "placeholder_park",
+      "title": {
+        "en": "A Park Encounter",
+        "nl": "Een ontmoeting in het park"
+      },
+      "briefing": {
+        "en": "Two people who know each other a little meet in the park. Watch both of them.",
+        "nl": "Twee mensen die elkaar een beetje kennen, komen elkaar tegen in het park. Kijk naar allebei."
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "text": {
+            "en": "The two stop on the path and start talking.",
+            "nl": "De twee stoppen op het pad en raken in gesprek."
+          }
+        },
+        {
+          "id": "b2",
+          "text": {
+            "en": "The person on the right moves closer.",
+            "nl": "De persoon rechts komt dichterbij."
+          }
+        },
+        {
+          "id": "b3",
+          "text": {
+            "en": "The person on the left takes a step back.",
+            "nl": "De persoon links doet een stap naar achteren."
+          }
+        },
+        {
+          "id": "b4",
+          "text": {
+            "en": "They keep talking.",
+            "nl": "Ze praten verder."
+          }
+        }
+      ],
+      "observations": [
+        {
+          "id": "o1",
+          "kind": "observed",
+          "text": {
+            "en": "The person on the left steps back",
+            "nl": "De persoon links stapt naar achteren"
+          },
+          "feedback": {
+            "en": "You could see this happen.",
+            "nl": "Dit kon je zien gebeuren."
+          }
+        },
+        {
+          "id": "o2",
+          "kind": "observed",
+          "text": {
+            "en": "The person on the right moves closer",
+            "nl": "De persoon rechts komt dichterbij"
+          },
+          "feedback": {
+            "en": "You could see this happen just before the step back. The order can matter.",
+            "nl": "Dit kon je zien gebeuren, vlak voor de stap naar achteren. De volgorde kan belangrijk zijn."
+          }
+        },
+        {
+          "id": "o3",
+          "kind": "notShown",
+          "text": {
+            "en": "The person on the left walks away",
+            "nl": "De persoon links loopt weg"
+          },
+          "feedback": {
+            "en": "They took one step back and stayed in the conversation.",
+            "nl": "De persoon links deed één stap naar achteren en bleef in gesprek."
+          }
+        },
+        {
+          "id": "o4",
+          "kind": "inference",
+          "text": {
+            "en": "The person on the left is afraid",
+            "nl": "De persoon links is bang"
+          },
+          "feedback": {
+            "en": "This is a conclusion about a feeling. The scene only shows a step back.",
+            "nl": "Dit is een conclusie over een gevoel. De scène laat alleen een stap naar achteren zien."
+          }
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "i1",
+          "kind": "overclaim",
+          "text": {
+            "en": "The person on the left clearly dislikes the other",
+            "nl": "De persoon links mag de ander duidelijk niet"
+          },
+          "feedback": {
+            "en": "One step back does not show this. They also kept talking.",
+            "nl": "Eén stap naar achteren laat dit niet zien. Ze praatten ook gewoon verder."
+          }
+        },
+        {
+          "id": "i2",
+          "kind": "plausible",
+          "text": {
+            "en": "The person on the left may prefer more space",
+            "nl": "Misschien wil de persoon links meer ruimte"
+          },
+          "feedback": {
+            "en": "This fits a step back right after someone moves closer.",
+            "nl": "Dit past bij een stap naar achteren, net nadat iemand dichterbij komt."
+          }
+        },
+        {
+          "id": "i3",
+          "kind": "plausible",
+          "text": {
+            "en": "The person on the left may want to stand more comfortably",
+            "nl": "Misschien wil de persoon links prettiger staan"
+          },
+          "feedback": {
+            "en": "People also move for simple practical reasons.",
+            "nl": "Mensen bewegen ook om heel praktische redenen."
+          }
+        },
+        {
+          "id": "i4",
+          "kind": "plausible",
+          "text": {
+            "en": "The person on the left may feel uncomfortable",
+            "nl": "Misschien voelt de persoon links zich ongemakkelijk"
+          },
+          "feedback": {
+            "en": "This is possible, but it is a feeling you cannot see directly.",
+            "nl": "Dit is mogelijk, maar het is een gevoel dat je niet rechtstreeks kunt zien."
+          }
+        },
+        {
+          "id": "i5",
+          "kind": "notEnoughInfo",
+          "text": {
+            "en": "There is not enough information to be sure",
+            "nl": "Er is te weinig informatie om het zeker te weten"
+          },
+          "feedback": {
+            "en": "Leaving the question open is a good habit when several explanations fit.",
+            "nl": "De vraag openlaten is een goede gewoonte als meerdere verklaringen passen."
+          }
+        }
+      ],
+      "contextQuestions": [
+        {
+          "id": "q1",
+          "credit": 0,
+          "text": {
+            "en": "Moving closer again to test the reaction",
+            "nl": "Weer dichterbij komen om de reactie te testen"
+          },
+          "feedback": {
+            "en": "This could make someone uncomfortable just to get an answer.",
+            "nl": "Zo voelt iemand zich misschien ongemakkelijk, alleen omdat jij een antwoord wilt."
+          }
+        },
+        {
+          "id": "q2",
+          "credit": 1,
+          "text": {
+            "en": "Giving more space and seeing what changes",
+            "nl": "Meer ruimte geven en kijken wat er verandert"
+          },
+          "feedback": {
+            "en": "This is considerate and may tell you something at the same time.",
+            "nl": "Dit is attent en kan je tegelijk iets vertellen."
+          }
+        },
+        {
+          "id": "q3",
+          "credit": 1,
+          "text": {
+            "en": "Asking whether this distance is comfortable",
+            "nl": "Vragen of deze afstand prettig is"
+          },
+          "feedback": {
+            "en": "A direct, friendly question lets them decide.",
+            "nl": "Met een directe, vriendelijke vraag kan de ander zelf kiezen."
+          }
+        }
+      ],
+      "responses": [
+        {
+          "id": "r1",
+          "credit": 1,
+          "text": {
+            "en": "“Would you prefer a little more space?”",
+            "nl": "“Heb je liever wat meer ruimte?”"
+          },
+          "feedback": {
+            "en": "This is respectful and does not guess at a reason.",
+            "nl": "Dit is respectvol en raadt niet naar een reden."
+          }
+        },
+        {
+          "id": "r2",
+          "credit": 0,
+          "text": {
+            "en": "“Why are you backing away from me?”",
+            "nl": "“Waarom deins je voor me terug?”"
+          },
+          "feedback": {
+            "en": "This turns a small movement into an accusation.",
+            "nl": "Dit maakt van een kleine beweging een verwijt."
+          }
+        },
+        {
+          "id": "r3",
+          "credit": 0.5,
+          "text": {
+            "en": "Carry on talking from where you are",
+            "nl": "Doorpraten vanaf de plek waar je staat"
+          },
+          "feedback": {
+            "en": "You no longer move closer, which helps, but you do not check what they prefer.",
+            "nl": "Je komt niet dichterbij en dat helpt, maar je vraagt niet wat de ander prettig vindt."
+          }
+        }
+      ],
+      "reveal": {
+        "en": "The person on the left simply prefers more personal space, whoever they talk to. Before you knew that, the other explanations were possible too.",
+        "nl": "De persoon links heeft gewoon graag wat meer ruimte, bij iedereen. Voordat je dat wist, waren de andere verklaringen ook mogelijk."
+      },
+      "learningPoint": {
+        "en": "A comfortable distance differs between people, cultures and situations. Give space, or ask what someone prefers.",
+        "nl": "Wat een prettige afstand is, verschilt per persoon, cultuur en situatie. Geef ruimte, of vraag wat iemand fijn vindt."
+      }
+    },
+    {
+      "id": "case_004",
+      "version": 2,
+      "rubricVersion": 1,
+      "location": "office",
+      "asset": "placeholder_office",
+      "title": {
+        "en": "The Late Reply",
+        "nl": "Het late antwoord"
+      },
+      "briefing": {
+        "en": "A team is dividing up the work for this week. Watch the colleague on the right.",
+        "nl": "Een team verdeelt het werk voor deze week. Kijk naar de collega rechts."
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "text": {
+            "en": "A teammate asks the colleague on the right to take on an extra task.",
+            "nl": "Een teamgenoot vraagt de collega rechts om een extra taak te doen."
+          }
+        },
+        {
+          "id": "b2",
+          "text": {
+            "en": "The colleague does not answer right away.",
+            "nl": "De collega geeft niet meteen antwoord."
+          }
+        },
+        {
+          "id": "b3",
+          "text": {
+            "en": "The colleague looks at the laptop.",
+            "nl": "De collega kijkt op de laptop."
+          }
+        },
+        {
+          "id": "b4",
+          "text": {
+            "en": "“Let me think,” says the colleague.",
+            "nl": "“Even denken”, zegt de collega."
+          }
+        }
+      ],
+      "observations": [
+        {
+          "id": "o1",
+          "kind": "notShown",
+          "text": {
+            "en": "Turns down the task",
+            "nl": "Wijst de taak af"
+          },
+          "feedback": {
+            "en": "This did not happen. The colleague only asked for time to think.",
+            "nl": "Dit gebeurde niet. De collega vroeg alleen om bedenktijd."
+          }
+        },
+        {
+          "id": "o2",
+          "kind": "observed",
+          "text": {
+            "en": "Pauses before answering",
+            "nl": "Wacht even met antwoorden"
+          },
+          "feedback": {
+            "en": "You could see this happen.",
+            "nl": "Dit kon je zien gebeuren."
+          }
+        },
+        {
+          "id": "o3",
+          "kind": "observed",
+          "text": {
+            "en": "Looks at the laptop",
+            "nl": "Kijkt op de laptop"
+          },
+          "feedback": {
+            "en": "You could see this happen. What is on the screen, you cannot know.",
+            "nl": "Dit kon je zien gebeuren. Wat er op het scherm staat, kun je niet weten."
+          }
+        },
+        {
+          "id": "o4",
+          "kind": "inference",
+          "text": {
+            "en": "Does not feel like helping",
+            "nl": "Heeft geen zin om te helpen"
+          },
+          "feedback": {
+            "en": "This is a conclusion about a motive. The scene only shows a pause.",
+            "nl": "Dit is een conclusie over een motief. De scène laat alleen een pauze zien."
+          }
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "i1",
+          "kind": "plausible",
+          "text": {
+            "en": "They may be considering the request",
+            "nl": "Misschien overweegt de collega de vraag"
+          },
+          "feedback": {
+            "en": "This fits the pause and the words “Let me think.”",
+            "nl": "Dit past bij de pauze en bij de woorden “Even denken”."
+          }
+        },
+        {
+          "id": "i2",
+          "kind": "notEnoughInfo",
+          "text": {
+            "en": "There is not enough information to be sure",
+            "nl": "Er is te weinig informatie om het zeker te weten"
+          },
+          "feedback": {
+            "en": "Leaving the question open is a good habit when several explanations fit.",
+            "nl": "De vraag openlaten is een goede gewoonte als meerdere verklaringen passen."
+          }
+        },
+        {
+          "id": "i3",
+          "kind": "plausible",
+          "text": {
+            "en": "They may be unsure whether they have time",
+            "nl": "Misschien weet de collega niet of er tijd voor is"
+          },
+          "feedback": {
+            "en": "This could explain the glance at the laptop.",
+            "nl": "Dit kan de blik op de laptop verklaren."
+          }
+        },
+        {
+          "id": "i4",
+          "kind": "plausible",
+          "text": {
+            "en": "They may not have understood the question",
+            "nl": "Misschien begreep de collega de vraag niet"
+          },
+          "feedback": {
+            "en": "This is possible too. A pause can mean that something is unclear.",
+            "nl": "Ook dit is mogelijk. Een pauze kan betekenen dat iets onduidelijk is."
+          }
+        },
+        {
+          "id": "i5",
+          "kind": "overclaim",
+          "text": {
+            "en": "They are obviously looking for an excuse",
+            "nl": "De collega zoekt duidelijk een smoes"
+          },
+          "feedback": {
+            "en": "Nothing in the scene shows this. It assumes a bad intention.",
+            "nl": "Niets in de scène laat dit zien. Het gaat uit van een slechte bedoeling."
+          }
+        }
+      ],
+      "contextQuestions": [
+        {
+          "id": "q1",
+          "credit": 0.5,
+          "text": {
+            "en": "Waiting a few more seconds",
+            "nl": "Nog een paar seconden wachten"
+          },
+          "feedback": {
+            "en": "This gives time, but you still would not know what they need.",
+            "nl": "Dit geeft tijd, maar je weet dan nog niet wat de ander nodig heeft."
+          }
+        },
+        {
+          "id": "q2",
+          "credit": 0,
+          "text": {
+            "en": "Judging by how long the silence lasts",
+            "nl": "Afgaan op hoelang de stilte duurt"
+          },
+          "feedback": {
+            "en": "The length of a pause does not tell you its reason.",
+            "nl": "Hoelang een pauze duurt, zegt niets over de reden."
+          }
+        },
+        {
+          "id": "q3",
+          "credit": 1,
+          "text": {
+            "en": "Asking what they need to know before deciding",
+            "nl": "Vragen wat de collega moet weten om te kiezen"
+          },
+          "feedback": {
+            "en": "This helps them answer and shows you what the pause was about.",
+            "nl": "Dit helpt bij het antwoorden en maakt duidelijk waar de pauze over ging."
+          }
+        }
+      ],
+      "responses": [
+        {
+          "id": "r1",
+          "credit": 0,
+          "text": {
+            "en": "“So that’s a no, then?”",
+            "nl": "“Dat is dus een nee?”"
+          },
+          "feedback": {
+            "en": "This fills in the answer and adds pressure.",
+            "nl": "Dit vult het antwoord in en voert de druk op."
+          }
+        },
+        {
+          "id": "r2",
+          "credit": 0.5,
+          "text": {
+            "en": "“Never mind, I’ll ask someone else.”",
+            "nl": "“Laat maar, ik vraag iemand anders.”"
+          },
+          "feedback": {
+            "en": "This takes the pressure off, but it decides for them.",
+            "nl": "Dit haalt de druk weg, maar je beslist voor de ander."
+          }
+        },
+        {
+          "id": "r3",
+          "credit": 1,
+          "text": {
+            "en": "“Would more time to think help?”",
+            "nl": "“Helpt het als je wat meer bedenktijd krijgt?”"
+          },
+          "feedback": {
+            "en": "This makes the pause okay and leaves the decision with them.",
+            "nl": "Zo mag de pauze er zijn en blijft de keuze bij de ander."
+          }
+        }
+      ],
+      "reveal": {
+        "en": "The colleague needed to check their schedule before promising anything. Before you knew that, the other explanations were possible too.",
+        "nl": "De collega wilde eerst de agenda bekijken voordat die iets beloofde. Voordat je dat wist, waren de andere verklaringen ook mogelijk."
+      },
+      "learningPoint": {
+        "en": "A pause is not a refusal. Giving someone time often leads to a more honest answer.",
+        "nl": "Een pauze is geen weigering. Wie tijd krijgt, geeft vaak een eerlijker antwoord."
+      }
+    },
+    {
+      "id": "case_005",
+      "version": 2,
+      "rubricVersion": 1,
+      "location": "cafe",
+      "asset": "placeholder_cafe",
+      "title": {
+        "en": "The Busy Table",
+        "nl": "De drukke tafel"
+      },
+      "briefing": {
+        "en": "Two friends have just sat down in a café. Watch the guest on the left while the friend tells a story.",
+        "nl": "Twee vrienden zitten net in een café. Kijk naar de gast links, terwijl de ander een verhaal vertelt."
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "text": {
+            "en": "The friend on the right starts telling a story.",
+            "nl": "De vriend rechts begint een verhaal te vertellen."
+          }
+        },
+        {
+          "id": "b2",
+          "text": {
+            "en": "The guest picks up the menu and reads it.",
+            "nl": "De gast pakt de menukaart en leest die."
+          }
+        },
+        {
+          "id": "b3",
+          "text": {
+            "en": "The friend keeps talking. The guest turns a page.",
+            "nl": "De vriend praat door. De gast slaat een bladzijde om."
+          }
+        },
+        {
+          "id": "b4",
+          "text": {
+            "en": "“Mm-hm,” says the guest, without looking up.",
+            "nl": "“Hm-hm”, zegt de gast, zonder op te kijken."
+          }
+        }
+      ],
+      "observations": [
+        {
+          "id": "o1",
+          "kind": "observed",
+          "text": {
+            "en": "Reads the menu while the friend talks",
+            "nl": "Leest de menukaart terwijl de vriend praat"
+          },
+          "feedback": {
+            "en": "You could see this happen.",
+            "nl": "Dit kon je zien gebeuren."
+          }
+        },
+        {
+          "id": "o2",
+          "kind": "notShown",
+          "text": {
+            "en": "Asks the friend to stop talking",
+            "nl": "Vraagt de vriend om te stoppen met praten"
+          },
+          "feedback": {
+            "en": "This did not happen in the scene. A replay can help you check what you remember.",
+            "nl": "Dit gebeurde niet in de scène. Opnieuw kijken helpt om je herinnering te controleren."
+          }
+        },
+        {
+          "id": "o3",
+          "kind": "inference",
+          "text": {
+            "en": "Finds the story dull",
+            "nl": "Vindt het verhaal niet interessant"
+          },
+          "feedback": {
+            "en": "This is a conclusion about an opinion. The scene only shows where they look and what they say.",
+            "nl": "Dit is een conclusie over een mening. De scène laat alleen zien waar de gast naar kijkt en wat die zegt."
+          }
+        },
+        {
+          "id": "o4",
+          "kind": "observed",
+          "text": {
+            "en": "Says “mm-hm” without looking up",
+            "nl": "Zegt “hm-hm” zonder op te kijken"
+          },
+          "feedback": {
+            "en": "You could see and hear this. It does not tell you how much they took in.",
+            "nl": "Dit kon je zien en horen. Het zegt niet hoeveel de gast heeft meegekregen."
+          }
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "i1",
+          "kind": "plausible",
+          "text": {
+            "en": "They may be choosing what to eat",
+            "nl": "Misschien kiest de gast iets te eten"
+          },
+          "feedback": {
+            "en": "This is a simple explanation that fits reading a menu.",
+            "nl": "Dit is een eenvoudige verklaring die past bij het lezen van een menukaart."
+          }
+        },
+        {
+          "id": "i2",
+          "kind": "overclaim",
+          "text": {
+            "en": "They have no respect for their friend",
+            "nl": "De gast heeft geen respect voor de vriend"
+          },
+          "feedback": {
+            "en": "Reading a menu does not show this. It judges the person, not the moment.",
+            "nl": "Het lezen van een menukaart laat dit niet zien. Het is een oordeel over de persoon, niet over het moment."
+          }
+        },
+        {
+          "id": "i3",
+          "kind": "plausible",
+          "text": {
+            "en": "They may be listening while they read",
+            "nl": "Misschien luistert de gast tijdens het lezen"
+          },
+          "feedback": {
+            "en": "The “mm-hm” could fit this. Not everyone looks at the speaker while listening.",
+            "nl": "Het “hm-hm” kan hierbij passen. Niet iedereen kijkt naar de spreker tijdens het luisteren."
+          }
+        },
+        {
+          "id": "i4",
+          "kind": "notEnoughInfo",
+          "text": {
+            "en": "There is not enough information to be sure",
+            "nl": "Er is te weinig informatie om het zeker te weten"
+          },
+          "feedback": {
+            "en": "Leaving the question open is a good habit when several explanations fit.",
+            "nl": "De vraag openlaten is een goede gewoonte als meerdere verklaringen passen."
+          }
+        },
+        {
+          "id": "i5",
+          "kind": "plausible",
+          "text": {
+            "en": "They may be distracted by the choice",
+            "nl": "Misschien is de gast afgeleid door de keuze"
+          },
+          "feedback": {
+            "en": "Choosing and listening at the same time can be hard.",
+            "nl": "Tegelijk kiezen en luisteren kan lastig zijn."
+          }
+        }
+      ],
+      "contextQuestions": [
+        {
+          "id": "q1",
+          "credit": 0,
+          "text": {
+            "en": "Testing them with a question about the story",
+            "nl": "De gast overhoren over het verhaal"
+          },
+          "feedback": {
+            "en": "This feels like a trap and is more likely to embarrass than to clarify.",
+            "nl": "Dit voelt als een valstrik en brengt iemand eerder in verlegenheid dan dat het iets verduidelijkt."
+          }
+        },
+        {
+          "id": "q2",
+          "credit": 0.5,
+          "text": {
+            "en": "Seeing whether they join in after ordering",
+            "nl": "Kijken of de gast na het bestellen meepraat"
+          },
+          "feedback": {
+            "en": "This may tell you more, but you keep guessing until then.",
+            "nl": "Dit kan je meer vertellen, maar tot die tijd blijf je raden."
+          }
+        },
+        {
+          "id": "q3",
+          "credit": 1,
+          "text": {
+            "en": "Asking whether they want to choose first",
+            "nl": "Vragen of de gast eerst wil kiezen"
+          },
+          "feedback": {
+            "en": "A practical question is easy to answer and clears things up right away.",
+            "nl": "Een praktische vraag is makkelijk te beantwoorden en geeft meteen duidelijkheid."
+          }
+        }
+      ],
+      "responses": [
+        {
+          "id": "r1",
+          "credit": 0.5,
+          "text": {
+            "en": "Pause the story until they look up",
+            "nl": "Het verhaal onderbreken tot de gast opkijkt"
+          },
+          "feedback": {
+            "en": "This gives them time, but they may wonder why you stopped.",
+            "nl": "Dit geeft tijd, maar de ander vraagt zich misschien af waarom je stopt."
+          }
+        },
+        {
+          "id": "r2",
+          "credit": 1,
+          "text": {
+            "en": "“Shall we order first?”",
+            "nl": "“Zullen we eerst bestellen?”"
+          },
+          "feedback": {
+            "en": "This solves the moment together, without blame.",
+            "nl": "Zo los je het samen op, zonder verwijt."
+          }
+        },
+        {
+          "id": "r3",
+          "credit": 0,
+          "text": {
+            "en": "“You never listen to me!”",
+            "nl": "“Je luistert ook nooit naar me!”"
+          },
+          "feedback": {
+            "en": "One moment becomes a judgement about always. That invites an argument.",
+            "nl": "Eén moment wordt een oordeel over altijd. Dat lokt ruzie uit."
+          }
+        }
+      ],
+      "reveal": {
+        "en": "The guest could not decide what to eat and found it hard to choose and listen at the same time. Before you knew that, the other explanations were possible too.",
+        "nl": "De gast wist nog niet wat te bestellen en vond het lastig om tegelijk te kiezen en te luisteren. Voordat je dat wist, waren de andere verklaringen ook mogelijk."
+      },
+      "learningPoint": {
+        "en": "Looking away does not prove that someone is not listening. Make room for the practical things first.",
+        "nl": "Wegkijken bewijst niet dat iemand niet luistert. Maak eerst ruimte voor de praktische dingen."
+      }
+    },
+    {
+      "id": "case_006",
+      "version": 2,
+      "rubricVersion": 1,
+      "location": "park",
+      "asset": "placeholder_park_group",
+      "title": {
+        "en": "The Group Walk",
+        "nl": "De groepswandeling"
+      },
+      "briefing": {
+        "en": "Four friends are out for a walk. Watch the person at the back, on the left.",
+        "nl": "Vier vrienden maken een wandeling. Kijk naar de persoon achteraan, links."
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "text": {
+            "en": "Three friends walk ahead, side by side, and chat.",
+            "nl": "Drie vrienden lopen voorop, naast elkaar, en kletsen."
+          }
+        },
+        {
+          "id": "b2",
+          "text": {
+            "en": "The fourth walks a few steps behind them.",
+            "nl": "De vierde loopt een paar stappen achter hen."
+          }
+        },
+        {
+          "id": "b3",
+          "text": {
+            "en": "The person at the back looks around.",
+            "nl": "De persoon achteraan kijkt om zich heen."
+          }
+        },
+        {
+          "id": "b4",
+          "text": {
+            "en": "A friend calls out a question. The person at the back answers with one word.",
+            "nl": "Een vriend roept een vraag. De persoon achteraan antwoordt met één woord."
+          }
+        }
+      ],
+      "observations": [
+        {
+          "id": "o1",
+          "kind": "inference",
+          "text": {
+            "en": "Feels left out",
+            "nl": "Voelt zich buitengesloten"
+          },
+          "feedback": {
+            "en": "This is a conclusion about a feeling. The scene shows distance, not a feeling.",
+            "nl": "Dit is een conclusie over een gevoel. De scène laat afstand zien, geen gevoel."
+          }
+        },
+        {
+          "id": "o2",
+          "kind": "observed",
+          "text": {
+            "en": "Walks behind the group",
+            "nl": "Loopt achter de groep"
+          },
+          "feedback": {
+            "en": "You could see this happen.",
+            "nl": "Dit kon je zien gebeuren."
+          }
+        },
+        {
+          "id": "o3",
+          "kind": "observed",
+          "text": {
+            "en": "Answers with one word",
+            "nl": "Antwoordt met één woord"
+          },
+          "feedback": {
+            "en": "You could see this happen. A short answer can have many reasons.",
+            "nl": "Dit kon je zien gebeuren. Een kort antwoord kan veel redenen hebben."
+          }
+        },
+        {
+          "id": "o4",
+          "kind": "notShown",
+          "text": {
+            "en": "Asks the others to wait",
+            "nl": "Vraagt de anderen om te wachten"
+          },
+          "feedback": {
+            "en": "This did not happen in the scene. A replay can help you check what you remember.",
+            "nl": "Dit gebeurde niet in de scène. Opnieuw kijken helpt om je herinnering te controleren."
+          }
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "i1",
+          "kind": "plausible",
+          "text": {
+            "en": "They may be enjoying some quiet",
+            "nl": "Misschien geniet de persoon achteraan van de rust"
+          },
+          "feedback": {
+            "en": "This fits looking around and saying little.",
+            "nl": "Dit past bij het rondkijken en de weinige woorden."
+          }
+        },
+        {
+          "id": "i2",
+          "kind": "plausible",
+          "text": {
+            "en": "They may walk at a different pace",
+            "nl": "Misschien loopt de persoon achteraan in een ander tempo"
+          },
+          "feedback": {
+            "en": "This is a simple, practical explanation for the distance.",
+            "nl": "Dit is een eenvoudige, praktische verklaring voor de afstand."
+          }
+        },
+        {
+          "id": "i3",
+          "kind": "overclaim",
+          "text": {
+            "en": "The others are clearly ignoring them",
+            "nl": "De anderen negeren de persoon achteraan duidelijk"
+          },
+          "feedback": {
+            "en": "A friend asked them a question, so the scene does not support this.",
+            "nl": "Een vriend stelde nog een vraag, dus de scène ondersteunt dit niet."
+          }
+        },
+        {
+          "id": "i4",
+          "kind": "plausible",
+          "text": {
+            "en": "They may feel left out",
+            "nl": "Misschien voelt de persoon achteraan zich buitengesloten"
+          },
+          "feedback": {
+            "en": "This is worth keeping in mind as one possibility among others.",
+            "nl": "Dit is goed om in gedachten te houden, als één van de mogelijkheden."
+          }
+        },
+        {
+          "id": "i5",
+          "kind": "notEnoughInfo",
+          "text": {
+            "en": "There is not enough information to be sure",
+            "nl": "Er is te weinig informatie om het zeker te weten"
+          },
+          "feedback": {
+            "en": "Leaving the question open is a good habit when several explanations fit.",
+            "nl": "De vraag openlaten is een goede gewoonte als meerdere verklaringen passen."
+          }
+        }
+      ],
+      "contextQuestions": [
+        {
+          "id": "q1",
+          "credit": 1,
+          "text": {
+            "en": "Walking beside them and asking how it is going",
+            "nl": "Naast de persoon achteraan gaan lopen en vragen hoe het gaat"
+          },
+          "feedback": {
+            "en": "This is friendly and private, so it is easier to be honest.",
+            "nl": "Dit is vriendelijk en onder vier ogen, dus eerlijk zijn is makkelijker."
+          }
+        },
+        {
+          "id": "q2",
+          "credit": 0.5,
+          "text": {
+            "en": "Looking back now and then",
+            "nl": "Af en toe achteromkijken"
+          },
+          "feedback": {
+            "en": "It is good to keep an eye out, but looking alone will not tell you the reason.",
+            "nl": "Het is goed om op te letten, maar alleen kijken vertelt je de reden niet."
+          }
+        },
+        {
+          "id": "q3",
+          "credit": 0,
+          "text": {
+            "en": "Asking the others what is wrong with them",
+            "nl": "De anderen vragen wat er mis is met de persoon achteraan"
+          },
+          "feedback": {
+            "en": "This assumes that something is wrong and talks about them, not with them.",
+            "nl": "Dit gaat ervan uit dat er iets mis is, en je praat over iemand in plaats van met iemand."
+          }
+        }
+      ],
+      "responses": [
+        {
+          "id": "r1",
+          "credit": 0,
+          "text": {
+            "en": "“Hurry up, you’re slowing us down!”",
+            "nl": "“Schiet op, je houdt ons op!”"
+          },
+          "feedback": {
+            "en": "This assumes they are a problem and puts them under pressure.",
+            "nl": "Dit doet alsof iemand een probleem is en zet die persoon onder druk."
+          }
+        },
+        {
+          "id": "r2",
+          "credit": 1,
+          "text": {
+            "en": "“Would you like to walk with us?”",
+            "nl": "“Wil je met ons meelopen?”"
+          },
+          "feedback": {
+            "en": "This is welcoming, and “no, I’m fine” is an easy answer too.",
+            "nl": "Dit is hartelijk, en “nee hoor, het is goed zo” kan ook makkelijk."
+          }
+        },
+        {
+          "id": "r3",
+          "credit": 0.5,
+          "text": {
+            "en": "Slow the group down without saying why",
+            "nl": "De groep langzamer laten lopen zonder uitleg"
+          },
+          "feedback": {
+            "en": "This keeps everyone together, but you do not know if it is what they want.",
+            "nl": "Zo blijft iedereen bij elkaar, maar je weet niet of die persoon dat wil."
+          }
+        }
+      ],
+      "reveal": {
+        "en": "The person at the back was enjoying the scenery and was happy with a little quiet. Before you knew that, the other explanations were possible too.",
+        "nl": "De persoon achteraan genoot van de omgeving en vond wat rust fijn. Voordat je dat wist, waren de andere verklaringen ook mogelijk."
+      },
+      "learningPoint": {
+        "en": "Being apart is not always being left out. An invitation that is easy to decline works either way.",
+        "nl": "Alleen lopen is niet altijd buitengesloten zijn. Een uitnodiging die je makkelijk kunt afslaan, werkt in beide gevallen."
+      }
+    }
+  ]
+}

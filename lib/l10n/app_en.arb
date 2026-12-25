@@ -1,0 +1,263 @@
+{
+  "@@locale": "en",
+  "appTitle": "Human Lens",
+  "@appTitle": {
+    "description": "Product name; do not translate."
+  },
+  "tagline": "Observe. Understand. Connect.",
+  "@tagline": {
+    "description": "Shown under the product name on the home screen."
+  },
+  "homeNextCase": "Your next case",
+  "@homeNextCase": {
+    "description": "Heading above the next case card."
+  },
+  "homeNoCases": "The first case is still being prepared.",
+  "@homeNoCases": {
+    "description": "Shown when no playable case is available."
+  },
+  "homeStartCase": "Start case",
+  "@homeStartCase": {
+    "description": "Button that opens the next case."
+  },
+  "contentError": "The cases could not be loaded. Please reinstall the app.",
+  "@contentError": {
+    "description": "Shown when bundled content is missing or invalid."
+  },
+  "caseLabel": "Case {number} • {location}",
+  "@caseLabel": {
+    "description": "Small label above a case title.",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "locationCafe": "Café",
+  "locationOffice": "Office",
+  "locationPark": "Park",
+  "back": "Back",
+  "@back": {
+    "description": "Tooltip of the back button inside a case."
+  },
+  "continueButton": "Continue",
+  "@continueButton": {
+    "description": "Moves to the next step of a case."
+  },
+  "briefingWatch": "Watch the scene",
+  "@briefingWatch": {
+    "description": "Button that starts the scene."
+  },
+  "sceneTitle": "Watch closely",
+  "@sceneTitle": {
+    "description": "Heading while the scene plays."
+  },
+  "sceneProgress": "Moment {current} of {total}",
+  "@sceneProgress": {
+    "description": "Position within the scene.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sceneNext": "Next moment",
+  "@sceneNext": {
+    "description": "Button that advances the scene."
+  },
+  "scenePause": "Pause",
+  "scenePlay": "Play automatically",
+  "sceneDone": "I have seen enough",
+  "@sceneDone": {
+    "description": "Button after the last moment, on first viewing."
+  },
+  "sceneReturn": "Back to my answers",
+  "@sceneReturn": {
+    "description": "Button after the last moment, during a replay."
+  },
+  "sceneReplay": "Replay scene",
+  "observeTitle": "What did you observe?",
+  "observeHint": "Select only what you could see happen.",
+  "interpretTitle": "Consider the context",
+  "interpretQuestion": "What might explain this?",
+  "interpretHint": "Select everything that seems possible.",
+  "contextQuestion": "What would help you find out?",
+  "chooseOneHint": "Choose one.",
+  "respondTitle": "How would you respond?",
+  "respondHint": "Imagine you are there with them. Choose one.",
+  "submitButton": "See what happened",
+  "@submitButton": {
+    "description": "Submits the answers and opens the debrief."
+  },
+  "debriefTitle": "Case debrief",
+  "debriefReveal": "What happened?",
+  "debriefLearning": "Learning point",
+  "debriefObservations": "What you observed",
+  "debriefInterpretations": "What you considered",
+  "debriefContext": "How you would find out",
+  "debriefResponse": "How you would respond",
+  "debriefAlso": "Also worth considering",
+  "@debriefAlso": {
+    "description": "Introduces good options the player did not choose."
+  },
+  "debriefPoints": "Your points",
+  "skillObservation": "Observation",
+  "skillUncertainty": "Open mind",
+  "@skillUncertainty": {
+    "description": "Score dimension for considering several explanations."
+  },
+  "skillContext": "Context",
+  "skillResponse": "Respectful response",
+  "pointsTotal": "Total",
+  "pointsOf": "{points} of {maximum}",
+  "@pointsOf": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      },
+      "maximum": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Play again",
+  "finishButton": "Finish",
+  "@finishButton": {
+    "description": "Closes the debrief."
+  },
+  "leaveTitle": "Leave this case?",
+  "leaveBody": "Your choices so far will not be saved.",
+  "leaveStay": "Keep playing",
+  "leaveConfirm": "Leave",
+  "homeBestScore": "Best result: {points} of {maximum}",
+  "saveFailedTitle": "Your result was not saved",
+  "saveFailedBody": "You can still read the debrief. Try saving again before you leave.",
+  "saveRetry": "Try again",
+  "@homeBestScore": {
+    "description": "Highest score for a case.",
+    "placeholders": {
+      "points": {
+        "type": "int"
+      },
+      "maximum": {
+        "type": "int"
+      }
+    }
+  },
+  "navHome": "Home",
+  "navCity": "City",
+  "navCases": "Cases",
+  "navProgress": "Progress",
+  "homeExploreCity": "Explore the city",
+  "homeAllDone": "You have completed every case",
+  "homeAllDoneHint": "Play this one again to improve your result.",
+  "cityTitle": "Explore the city",
+  "cityHint": "Choose a location to see its cases.",
+  "casesTitle": "Cases",
+  "locationCompleted": "{completed} of {total} completed",
+  "@locationCompleted": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "locationLocked": "{location}, locked",
+  "@locationLocked": {
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "unlockHint": "Complete a case at this location first: {location}.",
+  "@unlockHint": {
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "caseNew": "Not played yet",
+  "caseLocked": "Locked",
+  "nextCase": "Next case",
+  "progressTitle": "Your progress",
+  "progressXp": "{xp} XP",
+  "@progressXp": {
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "progressNextRank": "{xp} XP until {rank}",
+  "@progressNextRank": {
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      },
+      "rank": {
+        "type": "String"
+      }
+    }
+  },
+  "progressTopRank": "You have reached the highest rank.",
+  "progressCases": "{completed} of {total} cases completed",
+  "@progressCases": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "progressSkills": "Your skills",
+  "progressSkillsEmpty": "Complete a case to see your skills here.",
+  "progressSkillsHint": "Based on your first try at your latest cases.",
+  "percent": "{value}%",
+  "@percent": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewOn": "Practise again from {date}",
+  "@reviewOn": {
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "MMMMd"
+      }
+    }
+  },
+  "reviewDue": "Ready to practise again",
+  "progressDisclaimer": "These scores are about fictional scenes. They do not measure how well you understand people in real life.",
+  "rankObserver": "Observer",
+  "rankClueFinder": "Clue Finder",
+  "rankContextDetective": "Context Detective",
+  "rankConversationExplorer": "Conversation Explorer",
+  "rankMasterObserver": "Master Observer",
+  "settingsTitle": "Settings",
+  "settingsLanguage": "Language",
+  "settingsDeviceLanguage": "Same as device",
+  "settingsTextSize": "Text size",
+  "settingsTextDevice": "Same as device",
+  "settingsTextLarge": "Large",
+  "settingsTextExtraLarge": "Extra large",
+  "settingsMotion": "Motion",
+  "settingsReduceMotion": "Reduce motion",
+  "settingsReduceMotionHint": "Scenes wait for you to tap, and screens change without animation.",
+  "settingsFailed": "The setting could not be saved."
+}

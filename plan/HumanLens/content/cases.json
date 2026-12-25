@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "status": "draft_requires_review_and_nl_translation",
+  "cases": [
+    {
+      "id": "case_001",
+      "version": 1,
+      "location": "cafe",
+      "title": {
+        "en": "The Caf\u00e9 Mystery"
+      },
+      "scene": {
+        "en": "A guest checks their phone twice and looks toward the door."
+      },
+      "observations": [
+        "Checks phone twice",
+        "Looks toward door"
+      ],
+      "plausibleInterpretations": [
+        "Waiting for someone",
+        "Checking a message",
+        "Feeling rushed"
+      ],
+      "response": "Is everything okay, or are you waiting for someone?",
+      "reveal": "They are waiting for a delayed friend.",
+      "feedback": "These are possibilities, not proof. Seek context and ask respectfully.",
+      "asset": "placeholder_cafe",
+      "skills": [
+        "observation",
+        "context",
+        "empathy"
+      ]
+    },
+    {
+      "id": "case_002",
+      "version": 1,
+      "location": "office",
+      "title": {
+        "en": "The Quiet Meeting"
+      },
+      "scene": {
+        "en": "A colleague speaks briefly, then listens while others talk."
+      },
+      "observations": [
+        "Speaks briefly",
+        "Listens while others talk"
+      ],
+      "plausibleInterpretations": [
+        "Thinking carefully",
+        "Uncertain about the topic",
+        "Prefers listening"
+      ],
+      "response": "Would you like to add anything?",
+      "reveal": "They are considering a complex question.",
+      "feedback": "These are possibilities, not proof. Seek context and ask respectfully.",
+      "asset": "placeholder_office",
+      "skills": [
+        "observation",
+        "context",
+        "empathy"
+      ]
+    },
+    {
+      "id": "case_003",
+      "version": 1,
+      "location": "park",
+      "title": {
+        "en": "A Park Encounter"
+      },
+      "scene": {
+        "en": "A person steps back as another person moves closer."
+      },
+      "observations": [
+        "Steps back",
+        "Other person moves closer"
+      ],
+      "plausibleInterpretations": [
+        "Prefers more space",
+        "Needs to move",
+        "Feels uncomfortable"
+      ],
+      "response": "Would you prefer a little more space?",
+      "reveal": "They prefer more personal space.",
+      "feedback": "These are possibilities, not proof. Seek context and ask respectfully.",
+      "asset": "placeholder_park",
+      "skills": [
+        "observation",
+        "context",
+        "empathy"
+      ]
+    },
+    {
+      "id": "case_004",
+      "version": 1,
+      "location": "office",
+      "title": {
+        "en": "The Late Reply"
+      },
+      "scene": {
+        "en": "A teammate pauses before answering a request."
+      },
+      "observations": [
+        "Pauses before answering"
+      ],
+      "plausibleInterpretations": [
+        "Considering the request",
+        "Unsure of availability"
+      ],
+      "response": "Would more time to think help?",
+      "reveal": "They need to check their schedule.",
+      "feedback": "These are possibilities, not proof. Seek context and ask respectfully.",
+      "asset": "placeholder_office",
+      "skills": [
+        "observation",
+        "context",
+        "empathy"
+      ]
+    },
+    {
+      "id": "case_005",
+      "version": 1,
+      "location": "cafe",
+      "title": {
+        "en": "The Busy Table"
+      },
+      "scene": {
+        "en": "A guest looks at the menu while a companion speaks."
+      },
+      "observations": [
+        "Looks at menu",
+        "Companion speaks"
+      ],
+      "plausibleInterpretations": [
+        "Choosing food",
+        "Distracted by a choice"
+      ],
+      "response": "Shall we order first?",
+      "reveal": "They have not decided what to eat.",
+      "feedback": "These are possibilities, not proof. Seek context and ask respectfully.",
+      "asset": "placeholder_cafe",
+      "skills": [
+        "observation",
+        "context",
+        "empathy"
+      ]
+    },
+    {
+      "id": "case_006",
+      "version": 1,
+      "location": "park",
+      "title": {
+        "en": "The Group Walk"
+      },
+      "scene": {
+        "en": "One person walks behind the group and says little."
+      },
+      "observations": [
+        "Walks behind group",
+        "Says little"
+      ],
+      "plausibleInterpretations": [
+        "Enjoys quiet",
+        "Walking at a different pace",
+        "May feel excluded"
+      ],
+      "response": "Would you like to walk with us?",
+      "reveal": "They are enjoying the scenery.",
+      "feedback": "These are possibilities, not proof. Seek context and ask respectfully.",
+      "asset": "placeholder_park",
+      "skills": [
+        "observation",
+        "context",
+        "empathy"
+      ]
+    }
+  ]
+}

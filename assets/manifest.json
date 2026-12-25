@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 1,
+  "assets": {
+    "placeholder_cafe": {
+      "path": "assets/scenes/placeholder_cafe.svg",
+      "status": "placeholder",
+      "source": "Scene drawing from plan/HumanLens/art/02-observe.svg"
+    },
+    "placeholder_office": {
+      "path": "assets/scenes/placeholder_office.svg",
+      "status": "placeholder",
+      "source": "Original drawing made for this project"
+    },
+    "placeholder_park": {
+      "path": "assets/scenes/placeholder_park.svg",
+      "status": "placeholder",
+      "source": "Original drawing made for this project"
+    },
+    "placeholder_park_group": {
+      "path": "assets/scenes/placeholder_park_group.svg",
+      "status": "placeholder",
+      "source": "Original drawing made for this project"
+    }
+  }
+}
